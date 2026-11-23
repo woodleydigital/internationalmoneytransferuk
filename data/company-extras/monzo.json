@@ -1,7 +1,7 @@
 {
   "slug": "monzo",
   "number": "09446231",
-  "fetchedAt": "2026-11-16T14:00:01.209Z",
+  "fetchedAt": "2026-11-23T16:22:31.051Z",
   "previousNames": [
     {
       "name": "FOCUS FS LIMITED",
@@ -10,6 +10,12 @@
     }
   ],
   "timeline": [
+    {
+      "date": "2026-11-23",
+      "category": "confirmation-statement",
+      "label": "Confirmation statement filed",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/09446231/filing-history/MzU1NzU1MzYyMGFkaXF6a2N4/document?format=pdf&download=0"
+    },
     {
       "date": "2026-08-27",
       "category": "accounts",
@@ -183,12 +189,6 @@
       "category": "capital",
       "label": "Share capital filing",
       "url": "https://find-and-update.company-information.service.gov.uk/company/09446231/filing-history/MzM4MDY2OTU0NmFkaXF6a2N4/document?format=pdf&download=0"
-    },
-    {
-      "date": "2023-03-02",
-      "category": "confirmation-statement",
-      "label": "Confirmation statement filed",
-      "url": "https://find-and-update.company-information.service.gov.uk/company/09446231/filing-history/MzM3MTM1MzY0OGFkaXF6a2N4/document?format=pdf&download=0"
     }
   ],
   "charges": {

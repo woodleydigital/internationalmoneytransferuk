@@ -1,6 +1,6 @@
 {
   "slug": "moneygram",
-  "fetchedAt": "2026-11-16T13:36:51.469Z",
+  "fetchedAt": "2026-11-23T15:57:20.132Z",
   "status": "found",
   "pages": [
     "https://www.moneygram.com/gb/en",
@@ -8,13 +8,13 @@
     "https://www.moneygram.com/gb/en/send-and-receive/money-transfers-online",
     "https://www.moneygram.com/gb/en/send-and-receive/money-transfers-in-person",
     "https://www.moneygram.com/gb/en/corridor",
+    "https://www.moneygram.com/gb/en/help-center/track-a-transfer",
     "https://www.moneygram.com/gb/en/help-center",
     "https://www.moneygram.com/us/en/help-center/contact-us",
     "https://www.moneygram.com/gb/en/help-center/terms-and-conditions",
     "https://www.moneygram.com/gb/en/help-center/terms-of-use",
     "https://www.moneygram.com/gb/en/help-center/complaints",
-    "https://www.moneygram.com/gb/en/corridor/costa-rica",
-    "https://www.moneygram.com/gb/en/help-center/faq/send-receive/send-money-online/how-much-money-can-i-send-online-through-moneygram-are-there-limits-to-how"
+    "https://www.moneygram.com/gb/en/corridor/costa-rica"
   ],
   "quotes": [
     {
@@ -77,11 +77,6 @@
       "url": "https://go.moneygram.com/preferences?country=gb&language=en&fromLegacy=true",
       "status": "blocked",
       "reason": "robots.txt disallows the redirected page"
-    },
-    {
-      "url": "https://www.moneygram.com/gb/en/help-center/track-a-transfer",
-      "status": "error",
-      "reason": "fetch failed"
     }
   ]
 }

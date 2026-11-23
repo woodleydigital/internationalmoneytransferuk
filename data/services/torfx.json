@@ -1,15 +1,94 @@
 {
   "slug": "torfx",
-  "fetchedAt": "2026-11-16T13:39:20.199Z",
-  "status": "error",
-  "pages": [],
-  "quotes": [],
-  "attempts": [
+  "fetchedAt": "2026-11-23T16:00:25.268Z",
+  "status": "found",
+  "pages": [
+    "https://www.torfx.com/faqs",
+    "https://www.torfx.com/regular-transfers",
+    "https://www.torfx.com/emigrating",
+    "https://www.torfx.com/international-business-payments",
+    "https://www.torfx.com/case-studies",
+    "https://info.torfx.com/xerofaqs"
+  ],
+  "quotes": [
     {
-      "url": "https://www.torfx.com/faqs",
-      "status": "error",
-      "reason": "HTTP 403"
+      "topic": "safeguarding",
+      "text": "Our bank providers do not monitor the funds we place on safeguarding accounts or how we operate these accounts.",
+      "url": "https://www.torfx.com/faqs"
     },
+    {
+      "topic": "speed",
+      "text": "While the amount of time a transfer takes can depend on the currency, destination and receiving bank, the funds should be in your account on the same day or within no more than two working days for more exotic destinations.",
+      "url": "https://www.torfx.com/faqs",
+      "context": "How long will my transfer take?"
+    },
+    {
+      "topic": "limits",
+      "text": "We don’t have a maximum transfer limit and our range of services mean you can save money whatever the size of your transfer.",
+      "url": "https://www.torfx.com/faqs",
+      "context": "Is there a minimum or maximum transfer amount?"
+    },
+    {
+      "topic": "fees",
+      "text": "Our Regular Overseas Payments service is designed for recurrent transfers of between £500 and £10,000 but with our online platform you can also move as little as £100 on a fee-free basis.",
+      "url": "https://www.torfx.com/faqs",
+      "context": "Is there a minimum or maximum transfer amount?"
+    },
+    {
+      "topic": "fees",
+      "text": "While we don’t charge any transfer fees for our services, some fees may be applied to your transfer by other parties depending on the banks, countries or currencies involved.",
+      "url": "https://www.torfx.com/faqs",
+      "context": "What are receiving and intermediary fees?"
+    },
+    {
+      "topic": "fees",
+      "text": "At TorFX, we don't charge transfer fees or commission, and opening an account is free, with no obligation to make a transfer.",
+      "url": "https://www.torfx.com/faqs",
+      "context": "What fees are associated with sending money internationally?"
+    },
+    {
+      "topic": "speed",
+      "text": "While the amount of time a transfer takes can depend on the currency, destination and receiving bank, the funds should be in your account on the same day or within no more than two working days for more exotic destinations.",
+      "url": "https://www.torfx.com/regular-transfers",
+      "context": "How long does an international money transfer take?"
+    },
+    {
+      "topic": "countries",
+      "text": "Transfers to 120+ countries",
+      "url": "https://www.torfx.com/emigrating",
+      "context": "Emigrating? Save on currency transfers with TorFX — Why use TorFX for currency transfers when you’re emigrating? — 40+ currencies"
+    },
+    {
+      "topic": "countries",
+      "text": "Send 40+ currencies to 120+ countries",
+      "url": "https://www.torfx.com/international-business-payments"
+    },
+    {
+      "topic": "safeguarding",
+      "text": "We safeguard funds in segregated client accounts*, follow strict compliance procedures, and hold the highest credit rating with Dun & Bradstreet.",
+      "url": "https://www.torfx.com/international-business-payments",
+      "context": "International business payments"
+    },
+    {
+      "topic": "safeguarding",
+      "text": "We take full responsibility for operating our safeguarding accounts and keeping client funds securely segregated.",
+      "url": "https://www.torfx.com/international-business-payments",
+      "context": "International business payments"
+    },
+    {
+      "topic": "speed",
+      "text": "Most major currency transfers are completed within 1-2 working days, depending on the destination and currency involved.",
+      "url": "https://www.torfx.com/international-business-payments",
+      "context": "How long do payments take to arrive?"
+    },
+    {
+      "topic": "limits",
+      "text": "There’s no minimum or maximum transfer amount.",
+      "url": "https://www.torfx.com/international-business-payments",
+      "context": "Is there a minimum or maximum transfer amount?"
+    }
+  ],
+  "attempts": [
     {
       "url": "https://www.torfx.com/everyday-transfers",
       "status": "error",
@@ -29,7 +108,21 @@
       "url": "https://www.torfx.com/",
       "status": "error",
       "reason": "HTTP 403"
+    },
+    {
+      "url": "https://www.torfx.com/repatriation-of-funds",
+      "status": "error",
+      "reason": "HTTP 403"
+    },
+    {
+      "url": "https://www.torfx.com/buy-property-abroad",
+      "status": "error",
+      "reason": "HTTP 403"
+    },
+    {
+      "url": "https://www.torfx.com/large-transfers",
+      "status": "error",
+      "reason": "HTTP 403"
     }
-  ],
-  "error": "HTTP 403"
+  ]
 }

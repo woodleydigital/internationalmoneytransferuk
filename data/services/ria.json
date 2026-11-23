@@ -1,63 +1,65 @@
 {
   "slug": "ria",
-  "fetchedAt": "2026-11-16T13:38:47.824Z",
+  "fetchedAt": "2026-11-23T15:59:49.797Z",
   "status": "found",
   "pages": [
-    "https://www.riamoneytransfer.com/en-gb/send-money-online/",
-    "https://help.riamoneytransfer.com/hc/en-us/articles/4407752015249-How-our-fees-and-exchange-rates-work"
+    "https://www.riamoneytransfer.com/en-gb/send-money/",
+    "https://www.riamoneytransfer.com/en-gb/terms/",
+    "https://help.riamoneytransfer.com/hc/en-us/articles/4407752015249-How-our-fees-and-exchange-rates-work",
+    "https://www.riamoneytransfer.com/en-gb/send-money-in-person/",
+    "https://www.riamoneytransfer.com/en-gb/send-money-to-asia/",
+    "https://www.riamoneytransfer.com/en-gb/send-money-to-europe/",
+    "https://www.riamoneytransfer.com/en-gb/send-money-to-oceania/",
+    "https://help.riamoneytransfer.com/hc/en-us"
   ],
   "quotes": [
     {
       "topic": "countries",
-      "text": "Send money in a few taps to 190+ countries with Ria.",
-      "url": "https://www.riamoneytransfer.com/en-gb/send-money-online/"
+      "text": "With 100+ currencies, better rates, and stress-free transfers, we make sure you get the most out of your money.",
+      "url": "https://www.riamoneytransfer.com/en-gb/send-money/",
+      "context": "More ways to send money worldwide from the UK"
     },
     {
       "topic": "payout",
-      "text": "For bank deposit, add their bank and account number.",
-      "url": "https://www.riamoneytransfer.com/en-gb/send-money-online/",
-      "context": "Online money transfers in four easy steps"
+      "text": "A bank deposit lets recipients receive funds directly into their bank accounts.",
+      "url": "https://www.riamoneytransfer.com/en-gb/send-money/",
+      "context": "More ways to send money worldwide from the UK"
     },
     {
       "topic": "payout",
-      "text": "Send money directly to a bank account, for cash pickup at a nearby location, or a mobile wallet (available in many countries).",
-      "url": "https://www.riamoneytransfer.com/en-gb/send-money-online/",
-      "context": "Online money transfers in four easy steps"
+      "text": "Your loved ones can easily receive money into their mobile wallet for quick, direct access.",
+      "url": "https://www.riamoneytransfer.com/en-gb/send-money/",
+      "context": "More ways to send money worldwide from the UK"
     },
     {
       "topic": "countries",
-      "text": "Send money to 190+ countries",
-      "url": "https://www.riamoneytransfer.com/en-gb/send-money-online/"
-    },
-    {
-      "topic": "speed",
-      "text": "Bank transfer: up to 4 business days.",
-      "url": "https://www.riamoneytransfer.com/en-gb/send-money-online/",
-      "context": "How long does it take to send money online?"
+      "text": "With the Ria app, you can send money to 190+ countries and territories.",
+      "url": "https://www.riamoneytransfer.com/en-gb/send-money/",
+      "context": "More ways to send money worldwide from the UK — Send money on the go with the Ria app"
     },
     {
       "topic": "fees",
-      "text": "You’ll always see the total cost—including fees and exchange rate—before you send, so there are no surprises.",
-      "url": "https://www.riamoneytransfer.com/en-gb/send-money-online/",
-      "context": "Are there any fees for sending money?"
+      "text": "You can use the in-app calculator to check current rates and fees before making a transfer.",
+      "url": "https://www.riamoneytransfer.com/en-gb/send-money/",
+      "context": "More ways to send money worldwide from the UK"
     },
     {
-      "topic": "limits",
-      "text": "Spain : €5,000 per transfer, up to maximum of €25,000 every 365 days",
-      "url": "https://www.riamoneytransfer.com/en-gb/send-money-online/",
-      "context": "What are the online money transfer limits?"
+      "topic": "payout",
+      "text": "9.1 Our Service provides various options by which a Payment Transaction is received, including cash at a Paying Agent, direct to a bank account or via our home delivery service, where available.",
+      "url": "https://www.riamoneytransfer.com/en-gb/terms/",
+      "context": "9. PAYMENT TRANSACTION EXECUTION"
     },
     {
-      "topic": "limits",
-      "text": "Rest of Europe* : €10,000 per transfer, up to a maximum of €25,000 every 365 days",
-      "url": "https://www.riamoneytransfer.com/en-gb/send-money-online/",
-      "context": "What are the online money transfer limits?"
+      "topic": "fees",
+      "text": "12.2 In accordance with the Regulations and before execution of a Payment Order, we shall provide information to you regarding the fee and any applicable exchange rates, which will be displayed in the order preview section of the Ria Money Transfer App.",
+      "url": "https://www.riamoneytransfer.com/en-gb/terms/",
+      "context": "12. FEES"
     },
     {
-      "topic": "limits",
-      "text": "Chile : 3,500,000 CLP per transfer, up to 10,000 USD per month",
-      "url": "https://www.riamoneytransfer.com/en-gb/send-money-online/",
-      "context": "What are the online money transfer limits?"
+      "topic": "safeguarding",
+      "text": "Relevant Funds will be safeguarded for as long as they are held by RIA, i.e. until funds are collected by the Beneficiary at destination or are paid out to the Recipient’s payment service provider.",
+      "url": "https://www.riamoneytransfer.com/en-gb/terms/",
+      "context": "18. SAFEGUARDING"
     },
     {
       "topic": "fees",
@@ -65,20 +67,33 @@
       "url": "https://help.riamoneytransfer.com/hc/en-us/articles/4407752015249-How-our-fees-and-exchange-rates-work"
     },
     {
-      "topic": "fees",
-      "text": "In some countries, fees vary by payment method.",
-      "url": "https://help.riamoneytransfer.com/hc/en-us/articles/4407752015249-How-our-fees-and-exchange-rates-work",
-      "context": "Do payment methods have different fees?"
+      "topic": "countries",
+      "text": "Send money in a few taps to 200+ countries with Ria.",
+      "url": "https://www.riamoneytransfer.com/en-gb/send-money-in-person/",
+      "context": "Send money in person with ease — Why choose Ria Money Transfer?"
+    },
+    {
+      "topic": "speed",
+      "text": "I t typically finalizes within the same day—usually within minutes —so your recipient could receive money almost immediately.",
+      "url": "https://www.riamoneytransfer.com/en-gb/send-money-to-asia/",
+      "context": "How long does it take to send money to Asia?"
+    },
+    {
+      "topic": "speed",
+      "text": "This method usually takes 3-5 business days with smaller fees.",
+      "url": "https://www.riamoneytransfer.com/en-gb/send-money-to-asia/",
+      "context": "How long does it take to send money to Asia?"
+    },
+    {
+      "topic": "speed",
+      "text": "It typically finalizes within the same day— usually within minutes —so your recipient could receive money almost immediately.",
+      "url": "https://www.riamoneytransfer.com/en-gb/send-money-to-europe/",
+      "context": "How long does it take to send money to Europe from the U.S.?"
     }
   ],
   "attempts": [
     {
-      "url": "https://www.riamoneytransfer.com/en-gb/send-money/",
-      "status": "error",
-      "reason": "HTTP 403"
-    },
-    {
-      "url": "https://www.riamoneytransfer.com/en-gb/terms/",
+      "url": "https://www.riamoneytransfer.com/en-gb/send-money-online/",
       "status": "error",
       "reason": "HTTP 403"
     },
@@ -93,22 +108,7 @@
       "reason": "HTTP 403"
     },
     {
-      "url": "https://www.riamoneytransfer.com/en-gb/send-money-in-person/",
-      "status": "error",
-      "reason": "HTTP 403"
-    },
-    {
       "url": "https://www.riamoneytransfer.com/en-gb/send-money-to-africa/",
-      "status": "error",
-      "reason": "HTTP 403"
-    },
-    {
-      "url": "https://www.riamoneytransfer.com/en-gb/send-money-to-asia/",
-      "status": "error",
-      "reason": "HTTP 403"
-    },
-    {
-      "url": "https://www.riamoneytransfer.com/en-gb/send-money-to-europe/",
       "status": "error",
       "reason": "HTTP 403"
     },
@@ -123,22 +123,12 @@
       "reason": "HTTP 403"
     },
     {
-      "url": "https://www.riamoneytransfer.com/en-gb/send-money-to-oceania/",
+      "url": "https://www.riamoneytransfer.com/en-gb/international-money-transfer/",
       "status": "error",
       "reason": "HTTP 403"
     },
     {
       "url": "https://www.riamoneytransfer.com/en-gb/send-money-to-afghanistan/",
-      "status": "error",
-      "reason": "HTTP 403"
-    },
-    {
-      "url": "https://www.riamoneytransfer.com/en-gb/send-money-to-albania/",
-      "status": "error",
-      "reason": "HTTP 403"
-    },
-    {
-      "url": "https://www.riamoneytransfer.com/en-gb/send-money-to-argentina/",
       "status": "error",
       "reason": "HTTP 403"
     }

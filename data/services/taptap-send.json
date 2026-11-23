@@ -1,14 +1,14 @@
 {
   "slug": "taptap-send",
-  "fetchedAt": "2026-11-16T13:40:31.740Z",
+  "fetchedAt": "2026-11-23T16:01:52.209Z",
   "status": "found",
   "pages": [
-    "https://help.taptapsend.com/en/sending-countries/how-do-i-send-money-from-the-uk",
+    "https://support.taptapsend.com/en/sending-countries/how-do-i-send-money-from-the-uk",
     "https://www.taptapsend.com/en/legal/uk/user-agreement-uk",
     "https://www.taptapsend.com/en-gb",
-    "https://help.taptapsend.com/en/fees-and-pricing/what-are-my-sending-limits-at-taptap-send",
-    "https://help.taptapsend.com/en/sending-countries",
-    "https://help.taptapsend.com/en",
+    "https://support.taptapsend.com/en/fees-and-pricing/what-are-my-sending-limits-at-taptap-send",
+    "https://support.taptapsend.com/en/sending-countries",
+    "https://support.taptapsend.com/en",
     "https://www.taptapsend.com/en-gb/send-money-to/bangladesh",
     "https://www.taptapsend.com/en-gb/send-money-to/brazil",
     "https://www.taptapsend.com/en-gb/send-money-to/colombia",
@@ -20,43 +20,43 @@
     {
       "topic": "payout",
       "text": "With Taptap Send, you can send money from the United Kingdom directly to bank accounts, mobile wallets, and cash pick-up locations abroad.",
-      "url": "https://help.taptapsend.com/en/sending-countries/how-do-i-send-money-from-the-uk",
+      "url": "https://support.taptapsend.com/en/sending-countries/how-do-i-send-money-from-the-uk",
       "context": "How do I send money from the UK?"
     },
     {
       "topic": "countries",
       "text": "Taptap Send covers transfers to 80+ countries in Africa, the Americas, Asia, Europe, and the Middle East.",
-      "url": "https://help.taptapsend.com/en/sending-countries/how-do-i-send-money-from-the-uk",
+      "url": "https://support.taptapsend.com/en/sending-countries/how-do-i-send-money-from-the-uk",
       "context": "How do I send money from the UK?"
     },
     {
       "topic": "fees",
       "text": "Fees depend on where you're sending.",
-      "url": "https://help.taptapsend.com/en/sending-countries/how-do-i-send-money-from-the-uk",
+      "url": "https://support.taptapsend.com/en/sending-countries/how-do-i-send-money-from-the-uk",
       "context": "How much does it cost to send money?"
     },
     {
       "topic": "fees",
       "text": "For some destinations, a transfer fee applies, you'll see the exact amount before you confirm.",
-      "url": "https://help.taptapsend.com/en/sending-countries/how-do-i-send-money-from-the-uk",
+      "url": "https://support.taptapsend.com/en/sending-countries/how-do-i-send-money-from-the-uk",
       "context": "How much does it cost to send money?"
     },
     {
       "topic": "fees",
       "text": "For others, there's no transfer fee, but we make a small margin on the exchange rate.",
-      "url": "https://help.taptapsend.com/en/sending-countries/how-do-i-send-money-from-the-uk",
+      "url": "https://support.taptapsend.com/en/sending-countries/how-do-i-send-money-from-the-uk",
       "context": "How much does it cost to send money?"
     },
     {
       "topic": "safeguarding",
       "text": "Instead, we protect your funds through a process called safeguarding.",
-      "url": "https://help.taptapsend.com/en/sending-countries/how-do-i-send-money-from-the-uk",
+      "url": "https://support.taptapsend.com/en/sending-countries/how-do-i-send-money-from-the-uk",
       "context": "Your money is protected"
     },
     {
       "topic": "safeguarding",
       "text": "Safeguarding means that we keep your money in a safe bank account while we process your transfer.",
-      "url": "https://help.taptapsend.com/en/sending-countries/how-do-i-send-money-from-the-uk",
+      "url": "https://support.taptapsend.com/en/sending-countries/how-do-i-send-money-from-the-uk",
       "context": "Your money is protected"
     },
     {
@@ -80,7 +80,7 @@
     {
       "topic": "identity",
       "text": "We'll ask you to upload a source of funds document before the transfer can go through.",
-      "url": "https://help.taptapsend.com/en/fees-and-pricing/what-are-my-sending-limits-at-taptap-send",
+      "url": "https://support.taptapsend.com/en/fees-and-pricing/what-are-my-sending-limits-at-taptap-send",
       "context": "What are my sending limits at Taptap Send? — How do the fixed limits work?"
     },
     {
