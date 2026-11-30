@@ -1,7 +1,8 @@
 {
   "slug": "mukuru",
   "url": "https://www.mukuru.com/en-uk/",
-  "fetchedAt": "2026-11-23T15:58:40.182Z",
-  "status": "none",
-  "statements": []
+  "fetchedAt": "2026-11-30T16:59:55.269Z",
+  "status": "error",
+  "statements": [],
+  "error": "HTTP 403"
 }

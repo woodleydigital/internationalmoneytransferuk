@@ -1,106 +1,9 @@
 {
   "slug": "revolut",
-  "fetchedAt": "2026-11-23T15:58:02.900Z",
-  "status": "found",
-  "pages": [
-    "https://www.revolut.com/legal/standard-fees/",
-    "https://www.revolut.com/",
-    "https://www.revolut.com/legal/international-payment-fees/",
-    "https://www.revolut.com/legal/fees/",
-    "https://www.revolut.com/legal/standard-fees/history/",
-    "https://www.revolut.com/legal/Card-Transfer-Fees/",
-    "https://www.revolut.com/legal/pay-all-fees/",
-    "https://www.revolut.com/legal/fee-information-document/",
-    "https://www.revolut.com/a-radically-better-account/",
-    "https://www.revolut.com/money-transfer/send-money-to-india/",
-    "https://www.revolut.com/money-transfer/send-money-to-nigeria/"
-  ],
-  "quotes": [
-    {
-      "topic": "fees",
-      "text": "The “All other international payments” section of this page was updated on 14 October 2026 with the introduction of fixed fees.",
-      "url": "https://www.revolut.com/legal/standard-fees/",
-      "context": "Personal Fees (Standard)"
-    },
-    {
-      "topic": "fees",
-      "text": "The exact fee will depend on what currency you are sending and where you are sending it.",
-      "url": "https://www.revolut.com/legal/standard-fees/",
-      "context": "Personal Fees (Standard) — Send — All other international payments"
-    },
-    {
-      "topic": "fees",
-      "text": "For international payments in the local currency of the recipient country, you will be charged a fixed fee, listed below.",
-      "url": "https://www.revolut.com/legal/international-payment-fees/",
-      "context": "International Payment Fees"
-    },
-    {
-      "topic": "payout",
-      "text": "Transfer money to a bank account in India.",
-      "url": "https://www.revolut.com/money-transfer/send-money-to-india/",
-      "context": "Send money to India — Bank transfer"
-    },
-    {
-      "topic": "payout",
-      "text": "Coming soon: transfer money to a mobile wallet through their phone number.",
-      "url": "https://www.revolut.com/money-transfer/send-money-to-india/",
-      "context": "Send money to India — Mobile wallet transfer"
-    },
-    {
-      "topic": "countries",
-      "text": "This feature lets you make transfers in 36 currencies to other Revolut contacts — instantly and without transfer fees.",
-      "url": "https://www.revolut.com/money-transfer/send-money-to-india/",
-      "context": "Send money to India — Revolut-to-Revolut transfer"
-    },
-    {
-      "topic": "countries",
-      "text": "Send money online to your Revolut friends in 36 currencies without any transfer fees.",
-      "url": "https://www.revolut.com/money-transfer/send-money-to-india/",
-      "context": "Send money to India — No Revolut-to-Revolut transfer fees"
-    },
-    {
-      "topic": "speed",
-      "text": "If you're sending GBP from the UK to a INR account in India, your bank transfer will generally arrive within minutes.",
-      "url": "https://www.revolut.com/money-transfer/send-money-to-india/",
-      "context": "Send money to India — International bank transfers"
-    },
-    {
-      "topic": "countries",
-      "text": "Check out our routes and send money to 160+ countries worldwide.",
-      "url": "https://www.revolut.com/money-transfer/send-money-to-india/",
-      "context": "Send money to India — International money transfers"
-    },
-    {
-      "topic": "limits",
-      "text": "There are no transfer limits for most currencies and destination countries, but our payment partners may have set limits on certain currencies.",
-      "url": "https://www.revolut.com/money-transfer/send-money-to-india/",
-      "context": "Money transfer to India FAQs — How much money can I transfer online to India from the UK?"
-    },
-    {
-      "topic": "speed",
-      "text": "Bank transfers to India from abroad generally arrive within minutes.",
-      "url": "https://www.revolut.com/money-transfer/send-money-to-india/",
-      "context": "Money transfer to India FAQs — How long does a money transfer to India take? — How long do international bank transfers take?"
-    },
-    {
-      "topic": "speed",
-      "text": "Transfers to cards usually arrive in seconds, but they can take up to 30 minutes.",
-      "url": "https://www.revolut.com/money-transfer/send-money-to-india/",
-      "context": "Money transfer to India FAQs — How long does a money transfer to India take? — How long does a card transfer take?"
-    },
-    {
-      "topic": "payout",
-      "text": "Transfer money to a bank account in Nigeria.",
-      "url": "https://www.revolut.com/money-transfer/send-money-to-nigeria/",
-      "context": "Send money to Nigeria — Bank transfer"
-    },
-    {
-      "topic": "limits",
-      "text": "There are no transfer limits for most currencies and destination countries, but our payment partners may have set limits on certain currencies.",
-      "url": "https://www.revolut.com/money-transfer/send-money-to-nigeria/",
-      "context": "Money transfer to Nigeria FAQs — How much money can I transfer online to Nigeria from the UK?"
-    }
-  ],
+  "fetchedAt": "2026-11-30T16:52:42.471Z",
+  "status": "error",
+  "pages": [],
+  "quotes": [],
   "attempts": [
     {
       "url": "https://www.revolut.com/en-GB/international-transfers/",
@@ -108,24 +11,15 @@
       "reason": "robots.txt disallows collection"
     },
     {
-      "url": "https://www.revolut.com/legal/exchangingcryptocurrenciespersonalfees",
+      "url": "https://www.revolut.com/en-GB/legal/standard-fees/",
       "status": "error",
       "reason": "HTTP 403"
     },
     {
-      "url": "https://www.revolut.com/international-transfers/",
-      "status": "blocked",
-      "reason": "robots.txt disallows collection"
-    },
-    {
-      "url": "https://www.revolut.com/revolut-plus/",
-      "status": "error",
-      "reason": "HTTP 403"
-    },
-    {
-      "url": "https://www.revolut.com/money-transfer/",
+      "url": "https://www.revolut.com/en-GB/",
       "status": "error",
       "reason": "HTTP 403"
     }
-  ]
+  ],
+  "error": "robots.txt disallows collection"
 }

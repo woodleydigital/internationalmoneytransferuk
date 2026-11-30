@@ -1,0 +1,16 @@
+[
+  {
+    "date": "2026-11-30",
+    "source": "Companies House",
+    "field": "Latest accounts made up to",
+    "from": "2025-07-31",
+    "to": "2026-07-31"
+  },
+  {
+    "date": "2026-11-30",
+    "source": "Companies House",
+    "field": "Next accounts due",
+    "from": "2027-04-30",
+    "to": "2028-04-30"
+  }
+]

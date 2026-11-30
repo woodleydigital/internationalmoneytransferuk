@@ -1,9 +1,15 @@
 {
   "slug": "currency-solutions",
   "number": "04864491",
-  "fetchedAt": "2026-11-23T16:23:26.720Z",
+  "fetchedAt": "2026-11-30T17:12:51.936Z",
   "previousNames": [],
   "timeline": [
+    {
+      "date": "2026-11-27",
+      "category": "accounts",
+      "label": "Accounts filed, made up to 2026-07-31",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/04864491/filing-history/MzU1ODI3MjE4NGFkaXF6a2N4/document?format=pdf&download=0"
+    },
     {
       "date": "2026-09-28",
       "category": "confirmation-statement",
@@ -177,12 +183,6 @@
       "category": "accounts",
       "label": "Accounts filed, made up to 2017-03-31",
       "url": "https://find-and-update.company-information.service.gov.uk/company/04864491/filing-history/MzE4MjMyNjU3M2FkaXF6a2N4/document?format=pdf&download=0"
-    },
-    {
-      "date": "2017-01-24",
-      "category": "capital",
-      "label": "Share capital filing",
-      "url": "https://find-and-update.company-information.service.gov.uk/company/04864491/filing-history/MzE2NjUwODc0NGFkaXF6a2N4/document?format=pdf&download=0"
     }
   ],
   "charges": {

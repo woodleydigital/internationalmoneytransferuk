@@ -1,6 +1,6 @@
 {
   "slug": "fc-exchange",
-  "fetchedAt": "2026-11-23T16:02:36.507Z",
+  "fetchedAt": "2026-11-30T16:56:45.772Z",
   "status": "error",
   "pages": [],
   "quotes": [],
@@ -8,8 +8,8 @@
     {
       "url": "https://www.fcexchange.co.uk/",
       "status": "error",
-      "reason": "The operation was aborted due to timeout"
+      "reason": "fetch failed"
     }
   ],
-  "error": "The operation was aborted due to timeout"
+  "error": "fetch failed"
 }

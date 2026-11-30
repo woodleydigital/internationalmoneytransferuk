@@ -1,7 +1,7 @@
 {
   "slug": "caxton",
   "number": "04610337",
-  "fetchedAt": "2026-11-23T16:24:07.039Z",
+  "fetchedAt": "2026-11-30T17:13:32.163Z",
   "previousNames": [
     {
       "name": "CAXTON FX LIMITED",
@@ -10,6 +10,12 @@
     }
   ],
   "timeline": [
+    {
+      "date": "2026-11-26",
+      "category": "accounts",
+      "label": "Accounts filed, made up to 2026-02-28",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/04610337/filing-history/MzU1Nzg4OTU0NmFkaXF6a2N4/document?format=pdf&download=0"
+    },
     {
       "date": "2025-12-10",
       "category": "confirmation-statement",
@@ -183,12 +189,6 @@
       "category": "confirmation-statement",
       "label": "Confirmation statement filed",
       "url": "https://find-and-update.company-information.service.gov.uk/company/04610337/filing-history/MzI4ODcxNTMyMWFkaXF6a2N4/document?format=pdf&download=0"
-    },
-    {
-      "date": "2019-12-13",
-      "category": "confirmation-statement",
-      "label": "Confirmation statement filed",
-      "url": "https://find-and-update.company-information.service.gov.uk/company/04610337/filing-history/MzI1MjEyMTU1MGFkaXF6a2N4/document?format=pdf&download=0"
     }
   ],
   "charges": {
@@ -199,8 +199,8 @@
   },
   "owners": [],
   "accounts": {
-    "madeUpTo": "2025-02-28",
-    "filedOn": "2025-11-25",
+    "madeUpTo": "2026-02-28",
+    "filedOn": "2026-11-26",
     "url": "https://find-and-update.company-information.service.gov.uk/company/04610337/filing-history",
     "figures": []
   }

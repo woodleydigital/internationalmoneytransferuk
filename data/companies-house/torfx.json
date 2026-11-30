@@ -1,16 +1,16 @@
 {
   "slug": "torfx",
-  "fetchedAt": "2026-11-23T16:20:49.659Z",
+  "fetchedAt": "2026-11-30T17:10:14.873Z",
   "status": "unmatched",
   "match": {
-    "query": "https://www.torfx.com/",
+    "query": "TorFX",
     "rule": "Searched for the trading name and its UK variant; accepted only because exactly one active company has the trading name plus a legal-form suffix and a banking or payments SIC code.",
     "candidates": [
       {
-        "company_number": "05193147",
-        "title": "TOR CURRENCY EXCHANGE LIMITED"
+        "company_number": "08502656",
+        "title": "TORFX LTD"
       }
     ],
-    "outcome": "Provider's website states other companies; no name fallback"
+    "outcome": "No candidate with a payments SIC code"
   }
 }
