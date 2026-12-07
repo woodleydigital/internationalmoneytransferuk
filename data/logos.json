@@ -2,12 +2,12 @@
   "hsbc": {
     "file": "/logos/hsbc.png",
     "source": "https://www.hsbc.co.uk/etc.clientlibs/dpws/clientlibs-public/clientlib-site/resources/favicons/apple-touch-icon.png",
-    "fetchedAt": "2026-11-30T17:06:30.077Z"
+    "fetchedAt": "2026-12-07T17:10:56.038Z"
   },
   "virgin-money": {
     "file": "/logos/virgin-money.ico",
     "source": "https://uk.virginmoney.com/assets/favicons/vm/favicon.ico",
-    "fetchedAt": "2026-11-30T17:06:32.615Z"
+    "fetchedAt": "2026-12-07T17:10:58.429Z"
   },
   "paypal": {
     "file": "/logos/paypal.png",
@@ -17,7 +17,7 @@
   "barclays": {
     "file": "/logos/barclays.png",
     "source": "https://www.barclays.co.uk/content/dam/icons/favicons/barclays/apple-touch-icon-180x180.png",
-    "fetchedAt": "2026-11-30T17:06:34.623Z"
+    "fetchedAt": "2026-12-07T17:11:00.474Z"
   },
   "co-op-bank": {
     "file": "/logos/co-op-bank.png",
@@ -27,17 +27,17 @@
   "western-union": {
     "file": "/logos/western-union.ico",
     "source": "https://www.westernunion.com/content/dam/wu/logo/favicon-48x48.ico",
-    "fetchedAt": "2026-11-30T17:06:40.770Z"
+    "fetchedAt": "2026-12-07T17:11:06.735Z"
   },
   "tsb": {
     "file": "/logos/tsb.ico",
     "source": "https://www.tsb.co.uk/etc.clientlibs/tsb-public/clientlibs/clientlib-site/resources/apple-touch-icon-180x180.png",
-    "fetchedAt": "2026-11-30T17:06:44.241Z"
+    "fetchedAt": "2026-12-07T17:11:10.418Z"
   },
   "moneygram": {
     "file": "/logos/moneygram.svg",
     "source": "https://www.moneygram.com/assets/favicon.svg",
-    "fetchedAt": "2026-11-30T17:06:45.077Z"
+    "fetchedAt": "2026-12-07T17:11:11.410Z"
   },
   "ofx": {
     "file": "/logos/ofx.png",
@@ -47,27 +47,27 @@
   "santander": {
     "file": "/logos/santander.ico",
     "source": "https://www.santander.co.uk/favicon.ico",
-    "fetchedAt": "2026-11-30T17:06:50.739Z"
+    "fetchedAt": "2026-12-07T17:11:17.654Z"
   },
   "wise": {
     "file": "/logos/wise.png",
     "source": "https://wise.com/public-resources/assets/icons/wise-personal/apple_touch_icon.png",
-    "fetchedAt": "2026-11-30T17:06:52.623Z"
+    "fetchedAt": "2026-12-07T17:11:19.515Z"
   },
   "natwest": {
     "file": "/logos/natwest.png",
     "source": "https://www.natwest.com/apps/settings/wcm/designs/responsive_champion/clientlibs/resources/responsive_natwest_personal_favicon.png",
-    "fetchedAt": "2026-11-30T17:06:53.954Z"
+    "fetchedAt": "2026-12-07T17:11:20.855Z"
   },
   "skrill": {
     "file": "/logos/skrill.png",
-    "source": "https://www.skrill.com/typo3conf/ext/sitepackage/Resources/Public/images/icons/apple-touch-icon.png",
-    "fetchedAt": "2026-11-30T17:06:54.699Z"
+    "source": "https://www.skrill.com/_assets/0bfb7ad8267082dcb2400efed24b8f0d/images/icons/apple-touch-icon.png",
+    "fetchedAt": "2026-12-07T17:11:21.715Z"
   },
   "monzo": {
     "file": "/logos/monzo.png",
     "source": "https://monzo.com/images/icons/icon-x1024.png",
-    "fetchedAt": "2026-11-30T17:06:55.652Z"
+    "fetchedAt": "2026-12-07T17:11:23.034Z"
   },
   "revolut": {
     "file": "/logos/revolut.png",
@@ -77,32 +77,32 @@
   "bank-of-ireland-uk": {
     "file": "/logos/bank-of-ireland-uk.png",
     "source": "https://boi-public-assets.s3-eu-west-1.amazonaws.com/images/icons/apple-touch-icon-180x180.png",
-    "fetchedAt": "2026-11-30T17:07:00.906Z"
+    "fetchedAt": "2026-12-07T17:11:30.171Z"
   },
   "mukuru": {
     "file": "/logos/mukuru.png",
     "source": "https://www.mukuru.com/apple-touch-icon.png",
-    "fetchedAt": "2026-11-30T17:07:42.770Z"
+    "fetchedAt": "2026-12-07T17:12:12.075Z"
   },
   "nationwide": {
     "file": "/logos/nationwide.png",
     "source": "https://www.nationwide.co.uk/_next/static/images/apple-touch-icon-152x152-4252f8a5a352803fb56a9346b7763060.png",
-    "fetchedAt": "2026-11-30T17:07:43.277Z"
+    "fetchedAt": "2026-12-07T17:12:12.542Z"
   },
   "remitly": {
     "file": "/logos/remitly.png",
     "source": "https://media.remitly.io/apple_touch_icon.bD56TI2smTyVsGd5.png",
-    "fetchedAt": "2026-11-30T17:07:44.147Z"
+    "fetchedAt": "2026-12-07T17:12:13.250Z"
   },
   "xoom-paypal": {
     "file": "/logos/xoom-paypal.png",
     "source": "https://www.paypalobjects.com/marketing/web/icons/monogram/pp258.png",
-    "fetchedAt": "2026-11-30T17:07:44.933Z"
+    "fetchedAt": "2026-12-07T17:12:13.853Z"
   },
   "first-direct": {
     "file": "/logos/first-direct.png",
     "source": "https://www.firstdirect.com/etc.clientlibs/hsbc/fsdt/clientlibs/clientlib-site/resources/favicons/apple-touch-icon.png",
-    "fetchedAt": "2026-11-30T17:07:47.046Z"
+    "fetchedAt": "2026-12-07T17:12:15.202Z"
   },
   "instarem": {
     "file": "/logos/instarem.png",
@@ -112,37 +112,37 @@
   "lemfi": {
     "file": "/logos/lemfi.png",
     "source": "https://lemfi.com/apple-touch-icon.png",
-    "fetchedAt": "2026-11-30T17:07:55.012Z"
+    "fetchedAt": "2026-12-07T17:12:17.509Z"
   },
   "metro-bank": {
     "file": "/logos/metro-bank.png",
     "source": "https://www.metrobankonline.co.uk/static/images/apple-icon-180x180.png",
-    "fetchedAt": "2026-11-30T17:07:55.886Z"
+    "fetchedAt": "2026-12-07T17:12:18.424Z"
   },
   "ria": {
     "file": "/logos/ria.ico",
     "source": "https://www.riamoneytransfer.com/favicon.ico",
-    "fetchedAt": "2026-11-30T17:07:57.196Z"
+    "fetchedAt": "2026-12-07T17:12:19.601Z"
   },
   "sendwave": {
     "file": "/logos/sendwave.png",
     "source": "https://www.sendwave.com/web-cms-sw-assets/next-assets/icons/icon-256x256.png",
-    "fetchedAt": "2026-11-30T17:07:58.767Z"
+    "fetchedAt": "2026-12-07T17:12:21.142Z"
   },
   "tesco-bank": {
     "file": "/logos/tesco-bank.png",
     "source": "https://www.tescobank.com/favicons/apple-icon-180x180.png",
-    "fetchedAt": "2026-11-30T17:07:59.647Z"
+    "fetchedAt": "2026-12-07T17:12:21.938Z"
   },
   "worldremit": {
     "file": "/logos/worldremit.png",
     "source": "https://www.worldremit.com/web-cms-assets/next-assets/icons/icon-512x512.png",
-    "fetchedAt": "2026-11-30T17:08:00.741Z"
+    "fetchedAt": "2026-12-07T17:12:23.034Z"
   },
   "xe": {
     "file": "/logos/xe.png",
     "source": "https://www.xe.com/apple-touch-icon.png",
-    "fetchedAt": "2026-11-30T17:08:01.492Z"
+    "fetchedAt": "2026-12-07T17:12:23.585Z"
   },
   "torfx": {
     "file": "/logos/torfx.png",
@@ -152,22 +152,22 @@
   "currencies-direct": {
     "file": "/logos/currencies-direct.ico",
     "source": "https://www.currenciesdirect.com/favicon.ico",
-    "fetchedAt": "2026-11-30T17:08:06.717Z"
+    "fetchedAt": "2026-12-07T17:12:29.293Z"
   },
   "moneycorp": {
     "file": "/logos/moneycorp.ico",
     "source": "https://www.moneycorp.com/favicon.ico?favicon.0pv19-jjwezvu.ico",
-    "fetchedAt": "2026-11-30T17:08:07.959Z"
+    "fetchedAt": "2026-12-07T17:12:30.347Z"
   },
   "clear-currency": {
     "file": "/logos/clear-currency.png",
     "source": "https://www.clearcurrency.co.uk/favicon.png",
-    "fetchedAt": "2026-11-30T17:08:12.023Z"
+    "fetchedAt": "2026-12-07T17:12:34.129Z"
   },
   "cambridge-currencies": {
     "file": "/logos/cambridge-currencies.png",
     "source": "https://i0.wp.com/cambridgecurrencies.com/wp-content/uploads/2024/07/CC-Icon-Only-no-BG.png?fit=180%2C180&#038;ssl=1",
-    "fetchedAt": "2026-11-30T17:08:12.689Z"
+    "fetchedAt": "2026-12-07T17:12:34.861Z"
   },
   "smart-currency-exchange": {
     "file": "/logos/smart-currency-exchange.png",
@@ -177,57 +177,57 @@
   "equals-money": {
     "file": "/logos/equals-money.png",
     "source": "https://equalsmoney.com/apple-icon.png?apple-icon.06nx_uhzkhyzb.png",
-    "fetchedAt": "2026-11-30T17:08:40.795Z"
+    "fetchedAt": "2026-12-07T17:13:02.731Z"
   },
   "currency-solutions": {
     "file": "/logos/currency-solutions.png",
     "source": "https://www.currencysolutions.com/favicons/apple-touch-icon.png",
-    "fetchedAt": "2026-11-30T17:08:42.124Z"
+    "fetchedAt": "2026-12-07T17:13:04.719Z"
   },
   "transfergo": {
     "file": "/logos/transfergo.png",
     "source": "https://www.transfergo.com/wp-content/uploads/2023/07/cropped-Favicon_512x512.png?resize=300,300",
-    "fetchedAt": "2026-11-30T17:08:42.639Z"
+    "fetchedAt": "2026-12-07T17:13:05.210Z"
   },
   "paysend": {
     "file": "/logos/paysend.svg",
     "source": "https://paysend.com/favicon.svg",
-    "fetchedAt": "2026-11-30T17:08:44.861Z"
+    "fetchedAt": "2026-12-07T17:13:06.729Z"
   },
   "taptap-send": {
     "file": "/logos/taptap-send.png",
     "source": "https://cdn.prod.website-files.com/5ae897b18423ad8b62ceba7c/5af08aa0eaeb742d74a920d8_256w.png",
-    "fetchedAt": "2026-11-30T17:08:45.717Z"
+    "fetchedAt": "2026-12-07T17:13:07.468Z"
   },
   "starling-bank": {
     "file": "/logos/starling-bank.png",
     "source": "https://www.starlingbank.com/apple-touch-icon.png",
-    "fetchedAt": "2026-11-30T17:08:48.206Z"
+    "fetchedAt": "2026-12-07T17:13:09.682Z"
   },
   "chase-uk": {
     "file": "/logos/chase-uk.png",
     "source": "https://www.chase.co.uk/gb/en/apple-icon.png?96b93b8910318692",
-    "fetchedAt": "2026-11-30T17:08:49.792Z"
+    "fetchedAt": "2026-12-07T17:13:10.960Z"
   },
   "royal-bank-of-scotland": {
     "file": "/logos/royal-bank-of-scotland.png",
     "source": "https://www.rbs.co.uk/apps/settings/wcm/designs/responsive_champion/clientlibs/resources/responsive_rbs_personal_favicon.png",
-    "fetchedAt": "2026-11-30T17:08:51.700Z"
+    "fetchedAt": "2026-12-07T17:13:12.253Z"
   },
   "ulster-bank": {
     "file": "/logos/ulster-bank.png",
     "source": "https://www.ulsterbank.co.uk/apps/settings/wcm/designs/responsive_champion/clientlibs/resources/responsive_ulster_ni_personal_favicon.png",
-    "fetchedAt": "2026-11-30T17:08:57.197Z"
+    "fetchedAt": "2026-12-07T17:13:18.511Z"
   },
   "ms-bank": {
     "file": "/logos/ms-bank.png",
     "source": "https://bank.marksandspencer.com/etc.clientlibs/dpws/clientlibs-public/clientlib-marksandspencer/resources/favicons/apple-touch-icon.png",
-    "fetchedAt": "2026-11-30T17:08:59.168Z"
+    "fetchedAt": "2026-12-07T17:13:19.793Z"
   },
   "caxton": {
     "file": "/logos/caxton.png",
     "source": "https://caxton.io/hubfs/Caxton%20Logo%20-%20Individual%20Letters%20-%20C.png",
-    "fetchedAt": "2026-11-30T17:08:59.780Z"
+    "fetchedAt": "2026-12-07T17:13:20.360Z"
   },
   "pure-fx": {
     "file": "/logos/pure-fx.png",
@@ -237,21 +237,21 @@
   "handelsbanken": {
     "file": "/logos/handelsbanken.png",
     "source": "https://www.handelsbanken.co.uk/sv/sepu//180x180.png",
-    "fetchedAt": "2026-11-30T17:09:03.452Z"
+    "fetchedAt": "2026-12-07T17:13:24.430Z"
   },
   "halifax": {
     "file": "/logos/halifax.png",
     "source": "inline image on https://www.halifax.co.uk/",
-    "fetchedAt": "2026-11-30T17:07:02.129Z"
+    "fetchedAt": "2026-12-07T17:11:31.414Z"
   },
   "halo-financial": {
     "file": "/logos/halo-financial.png",
     "source": "https://www.currencyindex.co.uk/wp-content/uploads/2025/02/Screenshot_5.png",
-    "fetchedAt": "2026-11-30T17:08:39.829Z"
+    "fetchedAt": "2026-12-07T17:13:01.928Z"
   },
   "coutts": {
     "file": "/logos/coutts.png",
     "source": "https://www.coutts.com/apps/settings/wcm/designs/responsive_coutts/clientlibs/resources/favicon.png",
-    "fetchedAt": "2026-11-30T17:09:04.411Z"
+    "fetchedAt": "2026-12-07T17:13:25.847Z"
   }
 }

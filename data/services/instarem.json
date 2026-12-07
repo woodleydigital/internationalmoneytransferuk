@@ -1,93 +1,15 @@
 {
   "slug": "instarem",
-  "fetchedAt": "2026-11-30T16:53:52.682Z",
-  "status": "found",
-  "pages": [
-    "https://www.instarem.com/en-gb/",
-    "https://www.instarem.com/app/signup",
-    "https://www.instarem.com/en-gb/send-money-to-ghana/",
-    "https://www.instarem.com/en-gb/send-money-to-kenya/",
-    "https://www.instarem.com/en-gb/send-money-to-nigeria/",
-    "https://www.instarem.com/en-gb/send-money-to-uganda/",
-    "https://www.instarem.com/en-gb/send-money-to-australia/",
-    "https://www.instarem.com/en-gb/send-money-to-bangladesh/",
-    "https://www.instarem.com/en-gb/send-money-to-bhutan/",
-    "https://www.instarem.com/en-gb/send-money-to-china/",
-    "https://www.instarem.com/en-gb/send-money-to-hong-kong/",
-    "https://www.instarem.com/en-gb/send-money-to-india/"
-  ],
-  "quotes": [
+  "fetchedAt": "2026-12-07T16:58:26.980Z",
+  "status": "error",
+  "pages": [],
+  "quotes": [],
+  "attempts": [
     {
-      "topic": "fees",
-      "text": "Fees Fees and exchange rates vary by sending amount, currency, payment method, and receiving country.",
       "url": "https://www.instarem.com/en-gb/",
-      "context": "International money transfers"
-    },
-    {
-      "topic": "countries",
-      "text": "Send money confidently to 60+ countries in minutes.",
-      "url": "https://www.instarem.com/en-gb/",
-      "context": "Fast and secure international transfers"
-    },
-    {
-      "topic": "countries",
-      "text": "Send money to over 60 countries hassle-free and stay in the know with real-time tracking.",
-      "url": "https://www.instarem.com/en-gb/",
-      "context": "Money transfers at your fingertips"
-    },
-    {
-      "topic": "fees",
-      "text": "Sending money abroad with Instarem is simple and affordable, with no hidden fees or unfair FX margins.",
-      "url": "https://www.instarem.com/en-gb/",
-      "context": "What are the benefits of sending money online with Instarem?"
-    },
-    {
-      "topic": "fees",
-      "text": "You’ll see exchange rates and fees upfront, with no hidden charges.",
-      "url": "https://www.instarem.com/en-gb/",
-      "context": "How can I send money abroad using Instarem?"
-    },
-    {
-      "topic": "identity",
-      "text": "Your personal details: Name, email, phone number, identity proof (like a National ID or passport), and address documents.",
-      "url": "https://www.instarem.com/en-gb/",
-      "context": "What information do I need to provide to make an international money transfer with Instarem?"
-    },
-    {
-      "topic": "countries",
-      "text": "Small and medium enterprises can easily pay their overseas suppliers and employees in 160+ countries while enjoying competitive exchange rates, low fees, and dedicated support.",
-      "url": "https://www.instarem.com/en-gb/"
-    },
-    {
-      "topic": "identity",
-      "text": "Upload proof of address in UK and your identification documents.",
-      "url": "https://www.instarem.com/en-gb/send-money-to-ghana/",
-      "context": "How to send money to Ghana from UK: 4 easy steps"
-    },
-    {
-      "topic": "speed",
-      "text": "Most transfers are instant or same day​",
-      "url": "https://www.instarem.com/en-gb/send-money-to-ghana/",
-      "context": "Send money to Ghana with our international money transfer app"
-    },
-    {
-      "topic": "identity",
-      "text": "Upload proof of address in UK and your identification documents.",
-      "url": "https://www.instarem.com/en-gb/send-money-to-kenya/",
-      "context": "How to send money to Kenya from UK: 4 easy steps"
-    },
-    {
-      "topic": "speed",
-      "text": "Most transfers are instant or same day​",
-      "url": "https://www.instarem.com/en-gb/send-money-to-kenya/",
-      "context": "Send money to Kenya with our international money transfer app"
-    },
-    {
-      "topic": "speed",
-      "text": "Most transfers are instant or same day​",
-      "url": "https://www.instarem.com/en-gb/send-money-to-nigeria/",
-      "context": "Send money to Nigeria with our international money transfer app"
+      "status": "error",
+      "reason": "robots.txt HTTP 503"
     }
   ],
-  "attempts": []
+  "error": "robots.txt HTTP 503"
 }

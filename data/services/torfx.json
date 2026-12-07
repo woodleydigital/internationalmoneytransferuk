@@ -1,17 +1,65 @@
 {
   "slug": "torfx",
-  "fetchedAt": "2026-11-30T16:54:44.926Z",
-  "status": "error",
-  "pages": [],
-  "quotes": [],
+  "fetchedAt": "2026-12-07T16:59:20.211Z",
+  "status": "found",
+  "pages": [
+    "https://www.torfx.com/everyday-transfers",
+    "https://www.torfx.com/regular-transfers",
+    "https://www.torfx.com/buy-property-abroad"
+  ],
+  "quotes": [
+    {
+      "topic": "limits",
+      "text": "Use your online account or the TorFX app to send up to £50,000 24/7 – perfect for covering one-off payments, unexpected expenses, or transfers where speed and reliability are key.",
+      "url": "https://www.torfx.com/everyday-transfers",
+      "context": "Send money abroad swiftly and safely — Everyday currency transfers made easy"
+    },
+    {
+      "topic": "safeguarding",
+      "text": "Your funds are protected by robust safeguarding systems and strict regulatory standards.",
+      "url": "https://www.torfx.com/everyday-transfers",
+      "context": "Send money abroad swiftly and safely — Why choose TorFX when sending money overseas?"
+    },
+    {
+      "topic": "speed",
+      "text": "Most payments are processed quickly, and in many cases the funds arrive the same day.",
+      "url": "https://www.torfx.com/everyday-transfers",
+      "context": "How quickly will my international transfer arrive?"
+    },
+    {
+      "topic": "fees",
+      "text": "No, we don’t charge transfer fees on top of the agreed exchange rate.",
+      "url": "https://www.torfx.com/everyday-transfers",
+      "context": "Does TorFX charge transfer fees for international transfers?"
+    },
+    {
+      "topic": "fees",
+      "text": "Our exchange rates include a small margin above the wholesale rate, which is how we cover our costs, but the rate you agree is the rate you get with no additional charges.",
+      "url": "https://www.torfx.com/everyday-transfers",
+      "context": "Does TorFX charge transfer fees for international transfers?"
+    },
+    {
+      "topic": "speed",
+      "text": "While the amount of time a transfer takes can depend on the currency, destination and receiving bank, the funds should be in your account on the same day or within no more than two working days for more exotic destinations.",
+      "url": "https://www.torfx.com/everyday-transfers",
+      "context": "How long does an international money transfer take?"
+    },
+    {
+      "topic": "fees",
+      "text": "At TorFX, we don't charge transfer fees or commission, and opening an account is free, with no obligation to make a transfer.",
+      "url": "https://www.torfx.com/everyday-transfers",
+      "context": "What fees are associated with sending money internationally?"
+    },
+    {
+      "topic": "countries",
+      "text": "Transfers to 120+ countries",
+      "url": "https://www.torfx.com/buy-property-abroad",
+      "context": "Buying property abroad — Why use TorFX when buying property abroad? — 40+ currencies"
+    }
+  ],
   "attempts": [
     {
       "url": "https://www.torfx.com/faqs",
-      "status": "error",
-      "reason": "HTTP 403"
-    },
-    {
-      "url": "https://www.torfx.com/everyday-transfers",
       "status": "error",
       "reason": "HTTP 403"
     },
@@ -29,7 +77,36 @@
       "url": "https://www.torfx.com/",
       "status": "error",
       "reason": "HTTP 403"
+    },
+    {
+      "url": "https://www.torfx.com/large-transfers",
+      "status": "error",
+      "reason": "HTTP 403"
+    },
+    {
+      "url": "https://www.torfx.com/emigrating",
+      "status": "error",
+      "reason": "HTTP 403"
+    },
+    {
+      "url": "https://www.torfx.com/repatriation-of-funds",
+      "status": "error",
+      "reason": "HTTP 403"
+    },
+    {
+      "url": "https://www.torfx.com/international-business-payments",
+      "status": "error",
+      "reason": "HTTP 403"
+    },
+    {
+      "url": "https://www.torfx.com/case-studies",
+      "status": "error",
+      "reason": "HTTP 403"
+    },
+    {
+      "url": "https://www.torfx.com/homepage",
+      "status": "error",
+      "reason": "HTTP 403"
     }
-  ],
-  "error": "HTTP 403"
+  ]
 }

@@ -1,26 +1,30 @@
 {
   "slug": "currencies-direct",
-  "fetchedAt": "2026-11-30T16:54:45.592Z",
+  "fetchedAt": "2026-12-07T16:59:30.501Z",
   "status": "found",
   "pages": [
-    "https://help.currenciesdirect.com/en/sending-money/do-i-pay-any-fees-for-sending-money-needs-check",
-    "https://help.currenciesdirect.com/en/money-in-your-account/what-currencies-can-i-add-keep-or-receive-in-my-currencies-direct-wallets"
+    "https://help.currenciesdirect.com/en/privacy-and-security/how-is-my-money-protected"
   ],
   "quotes": [
     {
-      "topic": "fees",
-      "text": "We don’t charge transfer fees at Currencies Direct.",
-      "url": "https://help.currenciesdirect.com/en/sending-money/do-i-pay-any-fees-for-sending-money-needs-check",
-      "context": "Do I pay any fees for sending money?"
+      "topic": "safeguarding",
+      "text": "As an Electronic Money Institution (EMI) we’re covered by a system called safeguarding which has no upper limit, so it’s designed to protect all the money you hold with us.",
+      "url": "https://help.currenciesdirect.com/en/privacy-and-security/how-is-my-money-protected",
+      "context": "How is my money protected?"
     },
     {
-      "topic": "countries",
-      "text": "You can send and receive 49 currencies with Currencies Direct.",
-      "url": "https://help.currenciesdirect.com/en/money-in-your-account/what-currencies-can-i-add-keep-or-receive-in-my-currencies-direct-wallets",
-      "context": "Which currencies can I add, keep or receive in my Currencies Direct wallets?"
+      "topic": "safeguarding",
+      "text": "With safeguarding, your money is kept in separate bank accounts to the money we use to run our business.",
+      "url": "https://help.currenciesdirect.com/en/privacy-and-security/how-is-my-money-protected",
+      "context": "How is my money protected? — How we safeguard your money"
     }
   ],
   "attempts": [
+    {
+      "url": "https://help.currenciesdirect.com/en/sending-money/do-i-pay-any-fees-for-sending-money-needs-check",
+      "status": "error",
+      "reason": "HTTP 403"
+    },
     {
       "url": "https://help.currenciesdirect.com/en/sending-money/do-you-limit-how-much-i-can-send",
       "status": "error",
@@ -32,12 +36,17 @@
       "reason": "HTTP 403"
     },
     {
-      "url": "https://help.currenciesdirect.com/en/privacy-and-security/how-is-my-money-protected",
+      "url": "https://help.currenciesdirect.com/en/money-in-your-account/what-currencies-can-i-add-keep-or-receive-in-my-currencies-direct-wallets",
       "status": "error",
       "reason": "HTTP 403"
     },
     {
       "url": "https://www.currenciesdirect.com/",
+      "status": "error",
+      "reason": "HTTP 403"
+    },
+    {
+      "url": "https://help.currenciesdirect.com/en/privacy-and-security/safeguarding-the-legal-details",
       "status": "error",
       "reason": "HTTP 403"
     }

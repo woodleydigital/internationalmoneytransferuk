@@ -1,28 +1,6 @@
 {
   "slug": "instarem",
-  "fetchedAt": "2026-11-30T17:14:07.601Z",
-  "status": "not-listed",
-  "periods": [
-    {
-      "period": {
-        "label": "H1 2026",
-        "span": "1 January to 30 June 2026",
-        "pageUrl": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/our-insight/half-yearly-complaints-data-h1-2026",
-        "fileUrl": "https://www.financial-ombudsman.org.uk/files/324897/Business-complaints-data-H1-2026.xlsx",
-        "averageUpheld": "Average % of cases upheld = 26%"
-      },
-      "figures": null
-    },
-    {
-      "period": {
-        "label": "H2 2025",
-        "span": "1 July to 31 December 2025",
-        "pageUrl": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/our-insight/half-yearly-complaints-data-h2-2025",
-        "fileUrl": "https://www.financial-ombudsman.org.uk/files/324827/Business-complaints-data-H2-2025.xlsx",
-        "averageUpheld": "Average % of cases upheld = 29%"
-      },
-      "figures": null
-    }
-  ],
-  "company": "NIUM FINTECH LIMITED"
+  "fetchedAt": "2026-12-07T17:18:21.474Z",
+  "status": "no-company",
+  "periods": []
 }

@@ -1,10 +1,9 @@
 {
   "slug": "paypal",
-  "fetchedAt": "2026-11-30T16:51:25.998Z",
+  "fetchedAt": "2026-12-07T16:55:59.283Z",
   "status": "found",
   "pages": [
     "https://www.paypal.com/uk/digital-wallet/paypal-consumer-fees",
-    "https://www.paypal.com/uk/legalhub/paypal/useragreement-full",
     "https://www.paypal.com/uk/home",
     "https://www.paypal.com/uk/digital-wallet/send-receive-money/send-money",
     "https://www.paypal.com/uk/enterprise/paypal-braintree-fees",
@@ -12,8 +11,10 @@
     "https://www.paypal.com/ua/cshelp/article/expansion-of-services-%7C-paypal-ukraine-help1003",
     "https://www.paypal.com/uk/cshelp/contact-us",
     "https://www.paypal.com/uk/cshelp/complaints",
-    "https://www.paypal.com/us/digital-wallet/paypal-consumer-fees",
-    "https://www.paypal.com/uk/business/paypal-business-fees"
+    "https://www.paypal.com/uk/cshelp/article/whats-paypal-package-tracking-help956",
+    "https://www.paypal.com/uk/cshelp/article/what-is-paypal-help1286",
+    "https://www.paypal.com/uk/money-hub/article/ways-to-send-money",
+    "https://www.paypal.com/uk/money-hub/article/sending-money-abroad"
   ],
   "quotes": [
     {
@@ -22,21 +23,6 @@
       "url": "https://www.paypal.com/uk/digital-wallet/paypal-consumer-fees",
       "context": "Sending and receiving money — Sending international personal transactions — Rate Minimum/Maximum",
       "table": true
-    },
-    {
-      "topic": "safeguarding",
-      "text": "If we continue to hold the Relevant Funds at the end of the business day following the day on which we received the Relevant Funds, we will deposit these into a separate safeguarding bank account that are held with an authorised credit institution.",
-      "url": "https://www.paypal.com/uk/legalhub/paypal/useragreement-full"
-    },
-    {
-      "topic": "safeguarding",
-      "text": "This process of protecting relevant funds is referred to as safeguarding.",
-      "url": "https://www.paypal.com/uk/legalhub/paypal/useragreement-full"
-    },
-    {
-      "topic": "safeguarding",
-      "text": "We keep safeguarding your Relevant Funds until you pay them out of your PayPal account.",
-      "url": "https://www.paypal.com/uk/legalhub/paypal/useragreement-full"
     },
     {
       "topic": "countries",
@@ -57,12 +43,39 @@
       "context": "Send money — Is there a fee to send money with PayPal?"
     },
     {
+      "topic": "payout",
+      "text": "Recipients can then spend the money directly from the app or transfer it to their connected bank account.",
+      "url": "https://www.paypal.com/uk/money-hub/article/ways-to-send-money",
+      "context": "How to send someone money: 9 swift and safe ways — What are the different ways you can send money to people? — Money transfer apps"
+    },
+    {
+      "topic": "payout",
+      "text": "P2P payments are made through a website or money transfer app, which is linked to each party's bank account or payment card.",
+      "url": "https://www.paypal.com/uk/money-hub/article/ways-to-send-money",
+      "context": "How to send someone money: 9 swift and safe ways — What are the different ways you can send money to people? — P2P payments"
+    },
+    {
       "topic": "fees",
-      "text": "Other International PayPal Payouts 2% of total transaction amount (not to exceed the international maximum fee cap below )",
-      "url": "https://www.paypal.com/uk/business/paypal-business-fees",
-      "context": "PayPal Merchant Fees — Sending PayPal Payouts — Transaction Rate",
-      "table": true
+      "text": "However, fees and exchange rates can vary based on the destination country and amount, so it's essential for senders to review these details before proceeding with a transfer.",
+      "url": "https://www.paypal.com/uk/money-hub/article/sending-money-abroad",
+      "context": "How to send money overseas from the UK? — Ways to send money abroad — Payment Initiation Service Providers (PISP)"
     }
   ],
-  "attempts": []
+  "attempts": [
+    {
+      "url": "https://www.paypal.com/uk/legalhub/useragreement-full",
+      "status": "error",
+      "reason": "HTTP 403"
+    },
+    {
+      "url": "https://www.paypal.com/uk/legalhub/paypal/useragreement-full",
+      "status": "error",
+      "reason": "HTTP 403"
+    },
+    {
+      "url": "https://www.paypal.com/uk/digital-wallet/send-receive-money/send-money-internationally",
+      "status": "error",
+      "reason": "HTTP 403"
+    }
+  ]
 }

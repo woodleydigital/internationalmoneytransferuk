@@ -1,11 +1,10 @@
 {
   "slug": "tesco-bank",
-  "fetchedAt": "2026-11-30T16:54:24.268Z",
+  "fetchedAt": "2026-12-07T16:58:56.684Z",
   "status": "none",
   "pages": [
     "https://www.tescobank.com/",
     "https://www.tescobank.com/guides/cost-of-living/",
-    "https://www.tescobank.com/guides/budgeting/indoor-activities-on-a-budget/",
     "https://www.tescobank.com/loans/customer-help/",
     "https://www.tescobank.com/help/faqs/general-information/",
     "https://www.tescobank.com/help/financial-difficulty/",
@@ -14,7 +13,8 @@
     "https://www.tescobank.com/help/",
     "https://www.tescobank.com/mobile-banking-app/",
     "https://www.tescobank.com/online-banking/",
-    "https://www.tescobank.com/help/accessibility/"
+    "https://www.tescobank.com/help/accessibility/",
+    "https://www.tescobank.com/help/contact-us/"
   ],
   "quotes": [],
   "attempts": []

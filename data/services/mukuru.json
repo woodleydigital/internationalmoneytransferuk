@@ -1,76 +1,17 @@
 {
   "slug": "mukuru",
-  "fetchedAt": "2026-11-30T16:52:57.434Z",
-  "status": "found",
-  "pages": [
-    "https://www.mukuru.com/en-uk/help-support/faqs/",
-    "https://www.mukuru.com/en-uk/send-money/botswana-2/",
-    "https://www.mukuru.com/en-uk/send-money/drc/",
-    "https://www.mukuru.com/en-uk/send-money/india/"
-  ],
-  "quotes": [
-    {
-      "topic": "safeguarding",
-      "text": "Safeguarding means that we have to keep all of your money in accounts that are completely separate from the ones we use to run our business.",
-      "url": "https://www.mukuru.com/en-uk/help-support/faqs/",
-      "context": "What does Safeguarding mean?"
-    },
-    {
-      "topic": "safeguarding",
-      "text": "Not only are your funds held in dedicated safeguarding accounts which Remitix Limited holds with banks in the UK, but we also use rigorous internal safeguarding measures and procedures designed to ensure that our customers, other counterparties, and the wider market are protected in the event of financial stress.",
-      "url": "https://www.mukuru.com/en-uk/help-support/faqs/",
-      "context": "What does Safeguarding mean?"
-    },
-    {
-      "topic": "payout",
-      "text": "Whether you are sending cash for instant collection or topping up a bank account or mobile wallet, it has never been easier.",
-      "url": "https://www.mukuru.com/en-uk/help-support/faqs/"
-    },
-    {
-      "topic": "limits",
-      "text": "LITE users can send up to £600 per month.",
-      "url": "https://www.mukuru.com/en-uk/help-support/faqs/",
-      "context": "How much money can I send?"
-    },
-    {
-      "topic": "limits",
-      "text": "CORE users can send up to £4000 per month.",
-      "url": "https://www.mukuru.com/en-uk/help-support/faqs/",
-      "context": "How much money can I send?"
-    },
-    {
-      "topic": "limits",
-      "text": "Send up to £120,000 per calendar year on a MAX level by uploading your proof of income and address document.",
-      "url": "https://www.mukuru.com/en-uk/help-support/faqs/",
-      "context": "How much money can I send?"
-    },
-    {
-      "topic": "payout",
-      "text": "Send money for cash collection or directly into a mobile wallet",
-      "url": "https://www.mukuru.com/en-uk/send-money/botswana-2/",
-      "context": "Send money to Botswana"
-    },
-    {
-      "topic": "payout",
-      "text": "Instant cash collection at our Mukuru Orange Booths , Branches , trusted Payout Partners or Mobile Wallets.",
-      "url": "https://www.mukuru.com/en-uk/send-money/botswana-2/",
-      "context": "Send money to Botswana"
-    },
-    {
-      "topic": "countries",
-      "text": "Send to over 60+ countries with the Mukuru App",
-      "url": "https://www.mukuru.com/en-uk/send-money/botswana-2/"
-    },
-    {
-      "topic": "identity",
-      "text": "If your identity verification is unsuccessful, submit an identity document and selfie to be verified as a CORE user.",
-      "url": "https://www.mukuru.com/en-uk/send-money/botswana-2/",
-      "context": "How much money can I send?"
-    }
-  ],
+  "fetchedAt": "2026-12-07T16:57:38.750Z",
+  "status": "error",
+  "pages": [],
+  "quotes": [],
   "attempts": [
     {
       "url": "https://www.mukuru.com/en-uk/services/send-money/",
+      "status": "error",
+      "reason": "HTTP 403"
+    },
+    {
+      "url": "https://www.mukuru.com/en-uk/help-support/faqs/",
       "status": "error",
       "reason": "HTTP 403"
     },
@@ -83,51 +24,7 @@
       "url": "https://www.mukuru.com/en-uk/",
       "status": "error",
       "reason": "HTTP 403"
-    },
-    {
-      "url": "https://www.mukuru.com/en-uk/send-money/",
-      "status": "error",
-      "reason": "HTTP 403"
-    },
-    {
-      "url": "https://www.mukuru.com/en-uk/send-money/angola/",
-      "status": "error",
-      "reason": "HTTP 403"
-    },
-    {
-      "url": "https://www.mukuru.com/en-uk/send-money/cameroon/",
-      "status": "error",
-      "reason": "HTTP 403"
-    },
-    {
-      "url": "https://www.mukuru.com/en-uk/send-money/china/",
-      "status": "error",
-      "reason": "HTTP 403"
-    },
-    {
-      "url": "https://www.mukuru.com/en-uk/send-money/european-union/",
-      "status": "error",
-      "reason": "HTTP 403"
-    },
-    {
-      "url": "https://www.mukuru.com/en-uk/send-money/cote-divoire/",
-      "status": "error",
-      "reason": "HTTP 403"
-    },
-    {
-      "url": "https://www.mukuru.com/en-uk/send-money/bangladesh/",
-      "status": "error",
-      "reason": "HTTP 403"
-    },
-    {
-      "url": "https://www.mukuru.com/en-uk/send-money/ethiopia/",
-      "status": "error",
-      "reason": "HTTP 403"
-    },
-    {
-      "url": "https://www.mukuru.com/en-uk/send-money/ghana/",
-      "status": "error",
-      "reason": "HTTP 403"
     }
-  ]
+  ],
+  "error": "HTTP 403"
 }

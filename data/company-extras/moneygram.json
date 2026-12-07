@@ -1,7 +1,7 @@
 {
   "slug": "moneygram",
   "number": "03287157",
-  "fetchedAt": "2026-11-30T17:11:35.118Z",
+  "fetchedAt": "2026-12-07T17:15:53.979Z",
   "previousNames": [
     {
       "name": "APPLYLEASE LIMITED",
@@ -10,6 +10,12 @@
     }
   ],
   "timeline": [
+    {
+      "date": "2026-12-03",
+      "category": "confirmation-statement",
+      "label": "Confirmation statement filed",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/03287157/filing-history/MzU1OTEyOTg1NmFkaXF6a2N4/document?format=pdf&download=0"
+    },
     {
       "date": "2026-08-26",
       "category": "accounts",
@@ -183,12 +189,6 @@
       "category": "confirmation-statement",
       "label": "Confirmation statement filed",
       "url": "https://find-and-update.company-information.service.gov.uk/company/03287157/filing-history/MzE5MTgzMzE0N2FkaXF6a2N4/document?format=pdf&download=0"
-    },
-    {
-      "date": "2017-10-03",
-      "category": "accounts",
-      "label": "Accounts filed, made up to 2016-12-31",
-      "url": "https://find-and-update.company-information.service.gov.uk/company/03287157/filing-history/MzE4NjkwOTQ0NGFkaXF6a2N4/document?format=pdf&download=0"
     }
   ],
   "charges": {

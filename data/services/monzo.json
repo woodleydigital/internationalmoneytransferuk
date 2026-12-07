@@ -1,6 +1,6 @@
 {
   "slug": "monzo",
-  "fetchedAt": "2026-11-30T16:52:37.588Z",
+  "fetchedAt": "2026-12-07T16:57:09.962Z",
   "status": "found",
   "pages": [
     "https://monzo.com/help/payments-getting-started/sending-int-payments-web",
@@ -10,11 +10,11 @@
     "https://monzo.com/help/payments-getting-started/add-money-from-outside-uk",
     "https://monzo.com/help/payments-getting-started/monzo-iban",
     "https://monzo.com/help/payments-getting-started/unsupported-currencies",
+    "https://monzo.com/help/payments-getting-started/mca-price-claim",
     "https://monzo.com/help",
     "https://monzo.com/help/monzo-plus",
     "https://monzo.com/help/monzo-premium",
-    "https://monzo.com/help/payments-getting-started",
-    "https://monzo.com/help/payments-getting-started/accepted-currencies-web"
+    "https://monzo.com/help/payments-getting-started"
   ],
   "quotes": [
     {
@@ -40,12 +40,6 @@
       "text": "The maximum fee for each transaction is £1,000.",
       "url": "https://monzo.com/help/payments-getting-started/international-transfers-local-currency",
       "context": "What fees are charged for receiving international transfers?"
-    },
-    {
-      "topic": "availability",
-      "text": "You can't send GBP (Great British Pounds) internationally from your Monzo account.",
-      "url": "https://monzo.com/help/payments-getting-started/accepted-currencies-web",
-      "context": "Where can I find a list of supported currencies? — Sending international payments"
     }
   ],
   "attempts": []
