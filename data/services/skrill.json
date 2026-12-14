@@ -1,40 +1,22 @@
 {
   "slug": "skrill",
-  "fetchedAt": "2026-12-07T16:56:56.502Z",
+  "fetchedAt": "2026-12-14T22:28:22.079Z",
   "status": "found",
   "pages": [
-    "https://www.skrill.com/en/support/question/59/what-is-skrill-money-transfer-and-how-do-i-use-it/",
-    "https://www.skrill.com/en/support/question/56/what-is-the-skrill-money-transfer-verification/",
     "https://www.skrill.com/en/",
     "https://www.skrill.com/en/transfer-money/",
     "https://www.skrill.com/en/transfer-money/international-money-transfers/",
     "https://www.skrill.com/en/how-to-send-money/",
-    "https://www.skrill.com/gr/support/question/59/what-is-skrill-money-transfer-and-how-do-i-use-it/",
-    "https://www.skrill.com/cn/support/question/59/what-is-skrill-money-transfer-and-how-do-i-use-it/",
-    "https://www.skrill.com/cz/support/question/59/what-is-skrill-money-transfer-and-how-do-i-use-it/",
-    "https://www.skrill.com/en/support/",
     "https://www.skrill.com/en/siteinformation/fees/",
-    "https://www.skrill.com/en/crypto/live-cryptocurrency-prices/"
+    "https://www.skrill.com/en/crypto/live-cryptocurrency-prices/",
+    "https://www.skrill.com/en/skrill-news/crypto/what-is-cryptocurrency/",
+    "https://www.skrill.com/en/support/",
+    "https://www.skrill.com/en/support/category/23/security/supporting-your-needs/",
+    "https://www.skrill.com/en/skrill-news/product-updates/skrills-additional-support-programme/",
+    "https://www.skrill.com/de/geld-ueberweisen/internationale-ueberweisungen/",
+    "https://www.skrill.com/pt/transfer-money/international-money-transfers/"
   ],
   "quotes": [
-    {
-      "topic": "fees",
-      "text": "Transfer fees, if any, and approximate processing timeframe will also be displayed.",
-      "url": "https://www.skrill.com/en/support/question/59/what-is-skrill-money-transfer-and-how-do-i-use-it/",
-      "context": "What is Skrill Money Transfer and how do I use it? — How do I send money using Skrill Money Transfer?"
-    },
-    {
-      "topic": "fees",
-      "text": "The fees we charge (if any) depend on your payment method, send/receive currency, and send/receive country.",
-      "url": "https://www.skrill.com/en/support/question/59/what-is-skrill-money-transfer-and-how-do-i-use-it/",
-      "context": "What is Skrill Money Transfer and how do I use it? — What fees do you charge?"
-    },
-    {
-      "topic": "speed",
-      "text": "After receiving your money, we aim to transfer them instantly where possible, or within 24-72 hours, depending on the destination option and funding methods you have chosen. You will be notified on-screen when selecting your transaction details.",
-      "url": "https://www.skrill.com/en/support/question/59/what-is-skrill-money-transfer-and-how-do-i-use-it/",
-      "context": "What is Skrill Money Transfer and how do I use it?"
-    },
     {
       "topic": "payout",
       "text": "Skrill Money Transfer is an easy, safe and fast way of sending money to a bank account overseas.",
@@ -70,7 +52,24 @@
       "text": "We don’t charge any money transfer fees when you pay for your transaction by bank transfer.",
       "url": "https://www.skrill.com/en/transfer-money/international-money-transfers/",
       "context": "International money transfers services — What are the fees for using Skrill Money Transfer?"
+    },
+    {
+      "topic": "fees",
+      "text": "The 2.99% international transaction fee is applicable beginning on August 17, 2026.",
+      "url": "https://www.skrill.com/en/siteinformation/fees/",
+      "context": "Send money — Sending money to other U.S. Skrill customers is free."
     }
   ],
-  "attempts": []
+  "attempts": [
+    {
+      "url": "https://www.skrill.com/en/support/question/59/what-is-skrill-money-transfer-and-how-do-i-use-it/",
+      "status": "error",
+      "reason": "HTTP 500"
+    },
+    {
+      "url": "https://www.skrill.com/en/support/question/56/what-is-the-skrill-money-transfer-verification/",
+      "status": "error",
+      "reason": "HTTP 500"
+    }
+  ]
 }

@@ -1,18 +1,16 @@
 {
   "slug": "ria",
-  "fetchedAt": "2026-12-07T16:58:49.126Z",
+  "fetchedAt": "2026-12-14T22:30:15.034Z",
   "status": "found",
   "pages": [
     "https://www.riamoneytransfer.com/en-gb/send-money-online/",
     "https://www.riamoneytransfer.com/en-gb/terms/",
     "https://help.riamoneytransfer.com/hc/en-us/articles/4407752015249-How-our-fees-and-exchange-rates-work",
-    "https://www.riamoneytransfer.com/en-gb/",
     "https://www.riamoneytransfer.com/en-gb/mobile-app/",
-    "https://www.riamoneytransfer.com/en-gb/send-money-in-person/",
-    "https://www.riamoneytransfer.com/en-gb/send-money-to-asia/",
     "https://www.riamoneytransfer.com/en-gb/send-money-to-europe/",
+    "https://www.riamoneytransfer.com/en-gb/send-money-to-latin-america/",
     "https://www.riamoneytransfer.com/en-gb/send-money-to-north-america/",
-    "https://www.riamoneytransfer.com/en-gb/send-money-to-albania/"
+    "https://www.riamoneytransfer.com/en-gb/send-money-to-afghanistan/"
   ],
   "quotes": [
     {
@@ -92,21 +90,21 @@
     },
     {
       "topic": "countries",
-      "text": "Send money in a few taps to 190+ countries with Ria.",
-      "url": "https://www.riamoneytransfer.com/en-gb/",
-      "context": "Send money. Save time. Spend less."
+      "text": "Send money to 190+ countries in just a few taps.",
+      "url": "https://www.riamoneytransfer.com/en-gb/mobile-app/",
+      "context": "Send money with the Ria app in the UK"
     },
     {
       "topic": "speed",
-      "text": "I t typically finalizes within the same day—usually within minutes —so your recipient could receive money almost immediately.",
-      "url": "https://www.riamoneytransfer.com/en-gb/send-money-to-asia/",
-      "context": "How long does it take to send money to Asia?"
+      "text": "It typically finalizes within the same day— usually within minutes —so your recipient could receive money almost immediately.",
+      "url": "https://www.riamoneytransfer.com/en-gb/send-money-to-europe/",
+      "context": "How long does it take to send money to Europe from the U.S.?"
     },
     {
       "topic": "speed",
       "text": "This method usually takes 3-5 business days with smaller fees.",
-      "url": "https://www.riamoneytransfer.com/en-gb/send-money-to-asia/",
-      "context": "How long does it take to send money to Asia?"
+      "url": "https://www.riamoneytransfer.com/en-gb/send-money-to-europe/",
+      "context": "How long does it take to send money to Europe from the U.S.?"
     }
   ],
   "attempts": [
@@ -116,12 +114,22 @@
       "reason": "HTTP 403"
     },
     {
+      "url": "https://www.riamoneytransfer.com/en-gb/",
+      "status": "error",
+      "reason": "HTTP 403"
+    },
+    {
+      "url": "https://www.riamoneytransfer.com/en-gb/send-money-in-person/",
+      "status": "error",
+      "reason": "HTTP 403"
+    },
+    {
       "url": "https://www.riamoneytransfer.com/en-gb/send-money-to-africa/",
       "status": "error",
       "reason": "HTTP 403"
     },
     {
-      "url": "https://www.riamoneytransfer.com/en-gb/send-money-to-latin-america/",
+      "url": "https://www.riamoneytransfer.com/en-gb/send-money-to-asia/",
       "status": "error",
       "reason": "HTTP 403"
     },
@@ -131,7 +139,7 @@
       "reason": "HTTP 403"
     },
     {
-      "url": "https://www.riamoneytransfer.com/en-gb/send-money-to-afghanistan/",
+      "url": "https://www.riamoneytransfer.com/en-gb/send-money-to-albania/",
       "status": "error",
       "reason": "HTTP 403"
     },

@@ -1,15 +1,15 @@
 {
   "slug": "paysend",
-  "fetchedAt": "2026-12-07T17:00:28.166Z",
+  "fetchedAt": "2026-12-14T22:32:01.364Z",
   "status": "found",
   "pages": [
     "https://help.paysend.com/hc/en-gb/articles/29196188595741-Understanding-Paysend-fees",
     "https://help.paysend.com/hc/en-gb/categories/5092697897501-Sending-money",
-    "https://paysend.com/en-gb",
     "https://help.paysend.com/hc/en-gb/articles/32061158746269-Why-does-my-money-transfer-show-as-complete-when-the-money-hasn-t-arrived-yet",
     "https://help.paysend.com/hc/en-gb/categories/28052893947165-Help-More",
     "https://help.paysend.com/hc/en-gb/articles/21083894675229-Why-does-my-money-transfer-show-as-complete-when-the-money-hasn-t-arrived-yet",
     "https://help.paysend.com/hc/en-gb/articles/21058933272221-How-to-send-money-via-a-regular-SEPA-bank-transfer",
+    "https://help.paysend.com/hc/en-gb/articles/10511349392413-How-to-send-money-to-a-Paysend-account-via-mobile-number",
     "https://help.paysend.com/hc/en-gb/articles/20452304793629-How-to-check-if-I-can-send-money-to-a-particular-country",
     "https://help.paysend.com/hc/en-gb/sections/5989355466013-Fees-Exchange-rates",
     "https://help.paysend.com/hc/en-gb/articles/5989311261341-Understanding-Paysend-fees",
@@ -23,18 +23,6 @@
       "url": "https://help.paysend.com/hc/en-gb/articles/29196188595741-Understanding-Paysend-fees"
     },
     {
-      "topic": "countries",
-      "text": "Send to 170+ countries straight from your phone",
-      "url": "https://paysend.com/en-gb",
-      "context": "International transfer"
-    },
-    {
-      "topic": "fees",
-      "text": "Competitive exchange rate — our rate and fee are always shown before you confirm",
-      "url": "https://paysend.com/en-gb",
-      "context": "International transfer"
-    },
-    {
       "topic": "speed",
       "text": "In most cases, funds arrive instantly, but it can take up to 3 business days for the recipient’s bank to finish processing the transfer.",
       "url": "https://help.paysend.com/hc/en-gb/articles/32061158746269-Why-does-my-money-transfer-show-as-complete-when-the-money-hasn-t-arrived-yet"
@@ -45,12 +33,35 @@
       "url": "https://help.paysend.com/hc/en-gb/articles/21058933272221-How-to-send-money-via-a-regular-SEPA-bank-transfer"
     },
     {
+      "topic": "payout",
+      "text": "Cash pickup in Latin America: Mexico, Dominican Republic, Guatemala, Honduras, El Salvador",
+      "url": "https://help.paysend.com/hc/en-gb/articles/10511349392413-How-to-send-money-to-a-Paysend-account-via-mobile-number",
+      "context": "What details do I need to send a bank transfer?"
+    },
+    {
+      "topic": "payout",
+      "text": "Cash pickup transfers: common issues and how to resolve them",
+      "url": "https://help.paysend.com/hc/en-gb/articles/10511349392413-How-to-send-money-to-a-Paysend-account-via-mobile-number",
+      "context": "How to send money to a Paysend account via mobile number?"
+    },
+    {
+      "topic": "payout",
+      "text": "Cash pickup in the Philippines",
+      "url": "https://help.paysend.com/hc/en-gb/articles/10511349392413-How-to-send-money-to-a-Paysend-account-via-mobile-number",
+      "context": "How to send money to a Paysend account via mobile number?"
+    },
+    {
       "topic": "countries",
       "text": "You can send money from 49 countries and receive money in over 170 countries. The countries where you can send and receive money may change depending on where you registered with Paysend.",
       "url": "https://help.paysend.com/hc/en-gb/articles/20452304793629-How-to-check-if-I-can-send-money-to-a-particular-country"
     }
   ],
   "attempts": [
+    {
+      "url": "https://paysend.com/en-gb",
+      "status": "error",
+      "reason": "HTTP 403"
+    },
     {
       "url": "https://help.paysend.com/hc/en-gb/related/click",
       "status": "error",

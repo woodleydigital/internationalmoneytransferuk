@@ -1,42 +1,41 @@
 {
   "slug": "revolut",
-  "fetchedAt": "2026-12-07T16:57:16.623Z",
+  "fetchedAt": "2026-12-14T22:28:32.940Z",
   "status": "found",
   "pages": [
-    "https://www.revolut.com/legal/standard-fees/",
-    "https://www.revolut.com/",
-    "https://www.revolut.com/legal/Card-Transfer-Fees/",
-    "https://www.revolut.com/legal/pay-all-fees/",
-    "https://www.revolut.com/legal/exchangingcryptocurrenciespersonalfees/",
-    "https://www.revolut.com/legal/fee-information-document/",
     "https://www.revolut.com/international-transfers/",
-    "https://www.revolut.com/revolut-plus/",
-    "https://www.revolut.com/money-transfer/"
+    "https://www.revolut.com/",
+    "https://www.revolut.com/gettheapp/",
+    "https://www.revolut.com/money-transfer/remittances-price-comparison-disclaimer/",
+    "https://www.revolut.com/money-transfer/send-money-to-austria/",
+    "https://www.revolut.com/money-transfer/send-money-to-croatia/"
   ],
   "quotes": [
-    {
-      "topic": "fees",
-      "text": "The “All other international payments” section of this page was updated on 14 October 2026 with the introduction of fixed fees.",
-      "url": "https://www.revolut.com/legal/standard-fees/",
-      "context": "Personal Fees (Standard)"
-    },
-    {
-      "topic": "fees",
-      "text": "The exact fee will depend on what currency you are sending and where you are sending it.",
-      "url": "https://www.revolut.com/legal/standard-fees/",
-      "context": "Personal Fees (Standard) — Send — All other international payments"
-    },
-    {
-      "topic": "fees",
-      "text": "Flat fee in your base currency",
-      "url": "https://www.revolut.com/legal/pay-all-fees/",
-      "context": "\"Pay All Fees\" for international payments"
-    },
     {
       "topic": "countries",
       "text": "Keep more of it, with competitive rates when sending to 160+ countries & territories, in over 70 currencies.¹",
       "url": "https://www.revolut.com/international-transfers/",
       "context": "Transfers: ready for takeoff"
+    },
+    {
+      "topic": "fees",
+      "text": "Revolut Standard £999.99 -£0.65",
+      "url": "https://www.revolut.com/international-transfers/",
+      "context": "Transfers: ready for takeoff — Clear fees and competitive rates. — Provider Your total",
+      "table": true
+    },
+    {
+      "topic": "fees",
+      "text": "NatWest £1,044.59 -£45.25",
+      "url": "https://www.revolut.com/international-transfers/",
+      "context": "Transfers: ready for takeoff — Clear fees and competitive rates. — Provider Your total",
+      "table": true
+    },
+    {
+      "topic": "fees",
+      "text": "Exchange rates and transfer fees displayed are illustrative and only refreshed every minute.",
+      "url": "https://www.revolut.com/international-transfers/",
+      "context": "Transfers: ready for takeoff — Clear fees and competitive rates."
     },
     {
       "topic": "payout",
@@ -45,81 +44,108 @@
       "context": "Transfers: ready for takeoff — Wallet transfers"
     },
     {
-      "topic": "countries",
-      "text": "Send money to 160+ countries with competitive exchange rates and low fees, all in one app.",
-      "url": "https://www.revolut.com/money-transfer/",
-      "context": "International money transfer"
-    },
-    {
       "topic": "speed",
       "text": "Usually arrives in seconds",
-      "url": "https://www.revolut.com/money-transfer/",
-      "context": "International money transfer"
-    },
-    {
-      "topic": "countries",
-      "text": "Send money across 160+ countries.",
-      "url": "https://www.revolut.com/money-transfer/",
-      "context": "International money transfer"
+      "url": "https://www.revolut.com/money-transfer/send-money-to-austria/",
+      "context": "Send money to Austria"
     },
     {
       "topic": "payout",
-      "text": "Transfer money to a bank account in 160+ supported countries.",
-      "url": "https://www.revolut.com/money-transfer/",
-      "context": "International money transfer — Bank transfer"
+      "text": "Transfer money to a bank account in Austria.",
+      "url": "https://www.revolut.com/money-transfer/send-money-to-austria/",
+      "context": "Send money to Austria — Bank transfer"
+    },
+    {
+      "topic": "payout",
+      "text": "Coming soon: transfer money to a mobile wallet through their phone number.",
+      "url": "https://www.revolut.com/money-transfer/send-money-to-austria/",
+      "context": "Send money to Austria — Mobile wallet transfer"
+    },
+    {
+      "topic": "countries",
+      "text": "This feature lets you make transfers in 36 currencies to other Revolut contacts — instantly and without transfer fees.",
+      "url": "https://www.revolut.com/money-transfer/send-money-to-austria/",
+      "context": "Send money to Austria — Revolut-to-Revolut transfer"
+    },
+    {
+      "topic": "countries",
+      "text": "Send money online to your Revolut friends in 36 currencies without any transfer fees.",
+      "url": "https://www.revolut.com/money-transfer/send-money-to-austria/",
+      "context": "Send money to Austria — No Revolut-to-Revolut transfer fees"
     },
     {
       "topic": "speed",
-      "text": "International bank transfers from the UK generally arrive within 3–5 business days.",
-      "url": "https://www.revolut.com/money-transfer/",
-      "context": "International money transfer — International bank transfers"
-    },
-    {
-      "topic": "speed",
-      "text": "If you're sending EUR to a country in the SEPA region, your money could arrive within 2 working days or even in seconds.",
-      "url": "https://www.revolut.com/money-transfer/",
-      "context": "International money transfer — International bank transfers"
+      "text": "If you're sending GBP from the UK to a EUR account in Austria, your bank transfer will generally arrive within minutes.",
+      "url": "https://www.revolut.com/money-transfer/send-money-to-austria/",
+      "context": "Send money to Austria — International bank transfers"
     },
     {
       "topic": "limits",
       "text": "There are no transfer limits for most currencies and destination countries, but our payment partners may have set limits on certain currencies.",
-      "url": "https://www.revolut.com/money-transfer/",
-      "context": "International money transfer FAQs — How much money can I send abroad from the UK?"
+      "url": "https://www.revolut.com/money-transfer/send-money-to-austria/",
+      "context": "Money transfer to Austria FAQs — How much money can I transfer online to Austria from the UK?"
+    },
+    {
+      "topic": "speed",
+      "text": "Bank transfers to Austria from abroad generally arrive within minutes.",
+      "url": "https://www.revolut.com/money-transfer/send-money-to-austria/",
+      "context": "Money transfer to Austria FAQs — How long does a money transfer to Austria take? — How long do international bank transfers take?"
+    },
+    {
+      "topic": "limits",
+      "text": "There are no transfer limits for most currencies and destination countries, but our payment partners may have set limits on certain currencies.",
+      "url": "https://www.revolut.com/money-transfer/send-money-to-croatia/",
+      "context": "Money transfer to Croatia FAQs — How much money can I transfer online to Croatia from the UK?"
     }
   ],
   "attempts": [
     {
-      "url": "https://www.revolut.com/en-GB/international-transfers/",
+      "url": "https://www.revolut.com/en-GB/legal/standard-fees/",
       "status": "error",
       "reason": "HTTP 403"
     },
     {
-      "url": "https://www.revolut.com/legal/international-payment-fees/",
+      "url": "https://www.revolut.com/money-transfer/send-money-to-albania/",
       "status": "error",
       "reason": "HTTP 403"
     },
     {
-      "url": "https://www.revolut.com/legal/fees/",
+      "url": "https://www.revolut.com/money-transfer/send-money-to-andorra/",
       "status": "error",
       "reason": "HTTP 403"
     },
     {
-      "url": "https://www.revolut.com/legal/standard-fees/history/",
+      "url": "https://www.revolut.com/money-transfer/send-money-to-belgium/",
       "status": "error",
       "reason": "HTTP 403"
     },
     {
-      "url": "https://www.revolut.com/a-radically-better-account/",
+      "url": "https://www.revolut.com/money-transfer/send-money-to-bosnia-and-herzegovina/",
       "status": "error",
       "reason": "HTTP 403"
     },
     {
-      "url": "https://www.revolut.com/money-transfer/send-money-to-india/",
+      "url": "https://www.revolut.com/money-transfer/send-money-to-bulgaria/",
       "status": "error",
       "reason": "HTTP 403"
     },
     {
-      "url": "https://www.revolut.com/money-transfer/send-money-to-nigeria/",
+      "url": "https://www.revolut.com/money-transfer/send-money-to-cyprus/",
+      "status": "error",
+      "reason": "HTTP 403"
+    },
+    {
+      "url": "https://www.revolut.com/money-transfer/send-money-to-czech-republic/",
+      "status": "error",
+      "reason": "HTTP 403"
+    },
+    {
+      "url": "https://www.revolut.com/money-transfer/send-money-to-denmark/",
+      "status": "error",
+      "reason": "HTTP 403"
+    },
+    {
+      "url": "https://www.revolut.com/international-transfers/",
       "status": "error",
       "reason": "HTTP 403"
     }

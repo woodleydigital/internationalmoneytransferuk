@@ -1,20 +1,20 @@
 {
   "slug": "equals-money",
-  "fetchedAt": "2026-12-07T17:00:12.256Z",
+  "fetchedAt": "2026-12-14T22:31:44.468Z",
   "status": "found",
   "pages": [
     "https://equalsmoney.com/faqs/what-currencies-do-you-offer-for-international-payments",
     "https://equalsmoney.com/business-payments/mass-payments",
-    "https://equalsmoney.com/en-us/coming-soon",
+    "https://equalsmoney.com/",
     "https://equalsmoney.com/pricing",
     "https://equalsmoney.com/faq",
+    "https://equalsmoney.com/business",
+    "https://equalsmoney.com/case-studies/sargasso-grey",
+    "https://equalsmoney.com/case-studies/team-evolution-customer-stories",
+    "https://equalsmoney.com/case-studies/equals-money-ahmad-tea",
     "https://equalsmoney.com/forms/pricing-business",
     "https://equalsmoney.com/forms/pricing-business-plus",
-    "https://equalsmoney.com/forms/pricing-enterprise",
-    "https://equalsmoney.com/faqs/how-can-i-contact-the-international-payments-team",
-    "https://equalsmoney.com/faqs/is-there-a-fee-for-charities-and-non-profits",
-    "https://equalsmoney.com/faqs/can-i-use-funds-requests-to-ask-for-my-card-spending-limit-to-be-increased",
-    "https://equalsmoney.com/faqs/is-there-a-limit-on-how-many-open-funds-requests-a-requester-can-have"
+    "https://equalsmoney.com/forms/pricing-enterprise"
   ],
   "quotes": [
     {
@@ -37,8 +37,13 @@
     {
       "topic": "safeguarding",
       "text": "Instead, your money is protected via a safeguarding method in accordance with the Payment Services Regulations / E-money Regulations.",
-      "url": "https://equalsmoney.com/pricing",
-      "context": "Unlimited users on all plans"
+      "url": "https://equalsmoney.com/"
+    },
+    {
+      "topic": "countries",
+      "text": "With expert support from account managers like Thanim and same or next-working day transfers on payments in 140+ currencies, Equals takes care of foreign exchange so you can focus on driving your business forward.",
+      "url": "https://equalsmoney.com/case-studies/team-evolution-customer-stories",
+      "context": "Team Evolution makes payments at Olympic speed"
     }
   ],
   "attempts": []

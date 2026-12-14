@@ -1,11 +1,11 @@
 {
   "slug": "cambridge-currencies",
   "url": "https://cambridgecurrencies.com/",
-  "fetchedAt": "2026-12-07T16:59:49.199Z",
+  "fetchedAt": "2026-12-14T22:31:27.653Z",
   "status": "found",
   "statements": [
     {
-      "text": "Cambridge Currencies works with FCA-authorised payment partners — Currencycloud (FRN 900199) and ScioPay (FRN 927951) . All transfers are processed through their regulated infrastructure, with client funds safeguarded under UK regulations.",
+      "text": "Cambridge Currencies is not itself FCA-authorised. Transfers are executed through FCA-authorised payment partners Currencycloud (FRN 900199) and ScioPay (FRN 927951), and client funds are safeguarded. How safeguarding works . What is the minimum transfer amount?",
       "frns": [
         "900199",
         "927951"
@@ -13,12 +13,14 @@
       "companyNumbers": []
     },
     {
-      "text": "All transfers completed by phone with a dedicated specialist · FCA-authorised payment partners (Currencycloud FRN 900199, ScioPay FRN 927951) · Funds safeguarded",
+      "text": "Cambridge Currencies Ltd (Company No. 15402338) is not authorised by the FCA. Payment services are provided by FCA-authorised partners Currencycloud (FRN 900199) and ScioPay (FRN 927951). Funds are safeguarded by our FCA-regulated e-money partners at a credit institution and are not covered by the FSCS. Regulatory information .",
       "frns": [
         "900199",
         "927951"
       ],
-      "companyNumbers": []
+      "companyNumbers": [
+        "15402338"
+      ]
     },
     {
       "text": "© Copyright 2023–2026 Cambridge Currencies Ltd. All Rights Reserved. Registered in England & Wales Number: 15402338 . Payments secured via FCA-regulated partners (FRN: 927951 / 900199) and DNB-regulated entities.",

@@ -1,24 +1,28 @@
 {
   "slug": "equals-money",
-  "fetchedAt": "2026-12-07T17:14:52.029Z",
+  "fetchedAt": "2026-12-14T22:46:03.412Z",
   "status": "unmatched",
   "match": {
-    "query": "Equals Money",
+    "query": "https://equalsmoney.com/",
     "rule": "Searched for the trading name and its UK variant; accepted only because exactly one active company has the trading name plus a legal-form suffix and a banking or payments SIC code.",
     "candidates": [
       {
-        "company_number": "05539698",
-        "title": "EQUALS MONEY PLC"
+        "company_number": "06268340",
+        "title": "EQUALS MONEY UK LIMITED"
       },
       {
         "company_number": "09558664",
         "title": "EQUALS MONEY INTERNATIONAL LIMITED"
       },
       {
-        "company_number": "06268340",
-        "title": "EQUALS MONEY UK LIMITED"
+        "company_number": "09883437",
+        "title": "PAYRNET LIMITED"
+      },
+      {
+        "company_number": "12330839",
+        "title": "ROQQETT LTD"
       }
     ],
-    "outcome": "Ambiguous: 05539698, 09558664, 06268340"
+    "outcome": "Provider's website states other companies; no name fallback"
   }
 }

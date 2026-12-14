@@ -1,6 +1,6 @@
 {
   "slug": "cambridge-currencies",
-  "fetchedAt": "2026-12-07T16:59:47.714Z",
+  "fetchedAt": "2026-12-14T22:31:26.228Z",
   "status": "found",
   "pages": [
     "https://cambridgecurrencies.com/fees/",
@@ -86,27 +86,27 @@
     },
     {
       "topic": "countries",
-      "text": "Cambridge Currencies is a UK specialist currency broker handling international money transfers in 50+ currencies to 190+ countries.",
+      "text": "Supplier payments in 50+ currencies",
       "url": "https://cambridgecurrencies.com/",
-      "context": "Specialist international money transfers"
+      "context": "International money transfers, handled by a real person — Currency for UK businesses , without the bank queue"
     },
     {
       "topic": "countries",
-      "text": "We handle international payments to over 190 countries in 50+ currencies , processed through the regulated infrastructure of established global payment networks.",
+      "text": "Sending money to the UK Guides for 40+ countries",
       "url": "https://cambridgecurrencies.com/",
-      "context": "Specialist international money transfers — 190 countries, 50+ currencies"
+      "context": "International money transfers, handled by a real person — Popular international transfer routes"
     },
     {
       "topic": "safeguarding",
-      "text": "Safeguarding means client funds are held at a tier-one credit institution by our FCA-authorised partners and protected in the event of insolvency.",
-      "url": "https://cambridgecurrencies.com/",
-      "context": "Specialist international money transfers"
-    },
-    {
-      "topic": "safeguarding",
-      "text": "All transfers are processed through their regulated infrastructure, with client funds safeguarded under UK regulations.",
+      "text": "Transfers are executed through FCA-authorised payment partners Currencycloud (FRN 900199) and ScioPay (FRN 927951), and client funds are safeguarded.",
       "url": "https://cambridgecurrencies.com/",
       "context": "How is Cambridge Currencies regulated?"
+    },
+    {
+      "topic": "safeguarding",
+      "text": "Funds are safeguarded by our FCA-regulated e-money partners at a credit institution and are not covered by the FSCS.",
+      "url": "https://cambridgecurrencies.com/",
+      "context": "Ready when your transfer is"
     }
   ],
   "attempts": []

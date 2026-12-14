@@ -1,8 +1,8 @@
 {
   "slug": "instarem",
   "url": "https://www.instarem.com/en-gb/",
-  "fetchedAt": "2026-12-07T17:05:24.596Z",
+  "fetchedAt": "2026-12-14T22:37:00.485Z",
   "status": "error",
   "statements": [],
-  "error": "robots.txt HTTP 503"
+  "error": "HTTP 403"
 }

@@ -1,7 +1,7 @@
 {
   "slug": "post-office",
   "url": "https://www.postoffice.co.uk/",
-  "fetchedAt": "2026-12-07T17:02:19.357Z",
+  "fetchedAt": "2026-12-14T22:33:50.418Z",
   "status": "error",
   "statements": [],
   "error": "HTTP 403"

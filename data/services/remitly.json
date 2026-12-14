@@ -1,6 +1,6 @@
 {
   "slug": "remitly",
-  "fetchedAt": "2026-12-07T16:57:44.743Z",
+  "fetchedAt": "2026-12-14T22:29:16.697Z",
   "status": "found",
   "pages": [
     "https://www.remitly.com/gb/en/landing/send-limits",
@@ -79,21 +79,15 @@
     },
     {
       "topic": "countries",
-      "text": "Available in 130+ countries.",
+      "text": "Serving over 175 countries and more than 100 currencies worldwide.",
       "url": "https://www.remitly.com/gb/en",
-      "context": "Send money. Make progress."
+      "context": "Send money. Make progress. — Send money fast worldwide"
     },
     {
       "topic": "countries",
-      "text": "Every day, people keep life moving by sending money to their loved ones around the world, across 175+ countries in over 100 currencies.",
+      "text": "Available in 130+ countries.",
       "url": "https://www.remitly.com/gb/en",
       "context": "Send money. Make progress."
-    },
-    {
-      "topic": "speed",
-      "text": "Some eligible transfers may arrive within minutes, while others can take a few business days.",
-      "url": "https://www.remitly.com/gb/en/money-transfer",
-      "context": "Send international money transfers from the United Kingdom — Get help with sending money from the United Kingdom — How fast are online money transfers from the United Kingdom?"
     }
   ],
   "attempts": []

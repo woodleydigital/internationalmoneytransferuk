@@ -1,7 +1,7 @@
 {
   "slug": "currencies-direct",
   "url": "https://www.currenciesdirect.com/",
-  "fetchedAt": "2026-12-07T17:06:33.854Z",
+  "fetchedAt": "2026-12-14T22:38:08.071Z",
   "status": "error",
   "statements": [],
   "error": "HTTP 403"

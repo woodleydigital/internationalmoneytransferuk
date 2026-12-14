@@ -1,7 +1,40 @@
 {
   "slug": "equals-money",
-  "url": "https://equalsmoney.com/en-us/coming-soon",
-  "fetchedAt": "2026-12-07T17:09:02.369Z",
-  "status": "none",
-  "statements": []
+  "url": "https://equalsmoney.com/",
+  "fetchedAt": "2026-12-14T22:31:50.290Z",
+  "status": "found",
+  "statements": [
+    {
+      "text": "Registered in England & Wales · Company No. 06268340 · 3rd Floor, Vintners’ Place, 68 Upper Thames Street, London EC4V 3BJ",
+      "frns": [],
+      "companyNumbers": [
+        "06268340"
+      ],
+      "url": "https://equalsmoney.com/regulated-products-services"
+    },
+    {
+      "text": "Registered in England & Wales · Company No. 09558664 · 3rd Floor, Vintners’ Place, 68 Upper Thames Street, London EC4V 3BJ",
+      "frns": [],
+      "companyNumbers": [
+        "09558664"
+      ],
+      "url": "https://equalsmoney.com/regulated-products-services"
+    },
+    {
+      "text": "Registered in England & Wales · Company No. 09883437 · 3rd Floor, Vintners’ Place, 68 Upper Thames Street, London EC4V 3BJ",
+      "frns": [],
+      "companyNumbers": [
+        "09883437"
+      ],
+      "url": "https://equalsmoney.com/regulated-products-services"
+    },
+    {
+      "text": "Registered in England & Wales · Company No. 12330839 · 3rd Floor, Vintners’ Place, 68 Upper Thames Street, London EC4V 3BJ",
+      "frns": [],
+      "companyNumbers": [
+        "12330839"
+      ],
+      "url": "https://equalsmoney.com/regulated-products-services"
+    }
+  ]
 }

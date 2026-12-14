@@ -1,6 +1,6 @@
 {
   "slug": "instarem",
-  "fetchedAt": "2026-12-07T16:58:26.980Z",
+  "fetchedAt": "2026-12-14T22:29:53.950Z",
   "status": "error",
   "pages": [],
   "quotes": [],
@@ -8,8 +8,8 @@
     {
       "url": "https://www.instarem.com/en-gb/",
       "status": "error",
-      "reason": "robots.txt HTTP 503"
+      "reason": "HTTP 403"
     }
   ],
-  "error": "robots.txt HTTP 503"
+  "error": "HTTP 403"
 }

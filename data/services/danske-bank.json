@@ -1,6 +1,6 @@
 {
   "slug": "danske-bank",
-  "fetchedAt": "2026-12-07T17:01:32.806Z",
+  "fetchedAt": "2026-12-14T22:33:02.015Z",
   "status": "found",
   "pages": [
     "https://danskebank.co.uk/personal/help/payments/foreign-payments",
@@ -21,7 +21,7 @@
       "topic": "fees",
       "text": "If you hold a Danske account abroad, you can transfer funds into it, free of charge, using eBanking.",
       "url": "https://danskebank.co.uk/personal/help/payments/foreign-payments",
-      "context": "Transferring money abroad"
+      "context": "Transferring money abroad — Transferring to a Danske Bank overseas account"
     }
   ],
   "attempts": []
