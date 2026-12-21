@@ -1,6 +1,6 @@
 {
   "slug": "moneygram",
-  "fetchedAt": "2026-12-14T22:27:50.519Z",
+  "fetchedAt": "2026-12-21T12:55:48.683Z",
   "status": "found",
   "pages": [
     "https://www.moneygram.com/gb/en",
@@ -43,7 +43,7 @@
     },
     {
       "topic": "payout",
-      "text": "470,000+ locations worldwide for cash pickup",
+      "text": "480K+ locations worldwide for cash pickup",
       "url": "https://www.moneygram.com/gb/en/send-and-receive/money-transfers-online",
       "context": "Send money online with MoneyGram"
     },

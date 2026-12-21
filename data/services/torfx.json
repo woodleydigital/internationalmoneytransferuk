@@ -1,109 +1,17 @@
 {
   "slug": "torfx",
-  "fetchedAt": "2026-12-14T22:30:51.410Z",
-  "status": "found",
-  "pages": [
-    "https://www.torfx.com/everyday-transfers",
-    "https://www.torfx.com/help",
-    "https://www.torfx.com/regular-transfers",
-    "https://www.torfx.com/emigrating",
-    "https://www.torfx.com/case-studies",
-    "https://www.torfx.com/business"
-  ],
-  "quotes": [
-    {
-      "topic": "limits",
-      "text": "Use your online account or the TorFX app to send up to £50,000 24/7 – perfect for covering one-off payments, unexpected expenses, or transfers where speed and reliability are key.",
-      "url": "https://www.torfx.com/everyday-transfers",
-      "context": "Send money abroad swiftly and safely — Everyday currency transfers made easy"
-    },
-    {
-      "topic": "safeguarding",
-      "text": "Your funds are protected by robust safeguarding systems and strict regulatory standards.",
-      "url": "https://www.torfx.com/everyday-transfers",
-      "context": "Send money abroad swiftly and safely — Why choose TorFX when sending money overseas?"
-    },
-    {
-      "topic": "speed",
-      "text": "Most payments are processed quickly, and in many cases the funds arrive the same day.",
-      "url": "https://www.torfx.com/everyday-transfers",
-      "context": "How quickly will my international transfer arrive?"
-    },
-    {
-      "topic": "fees",
-      "text": "No, we don’t charge transfer fees on top of the agreed exchange rate.",
-      "url": "https://www.torfx.com/everyday-transfers",
-      "context": "Does TorFX charge transfer fees for international transfers?"
-    },
-    {
-      "topic": "fees",
-      "text": "Our exchange rates include a small margin above the wholesale rate, which is how we cover our costs, but the rate you agree is the rate you get with no additional charges.",
-      "url": "https://www.torfx.com/everyday-transfers",
-      "context": "Does TorFX charge transfer fees for international transfers?"
-    },
-    {
-      "topic": "speed",
-      "text": "While the amount of time a transfer takes can depend on the currency, destination and receiving bank, the funds should be in your account on the same day or within no more than two working days for more exotic destinations.",
-      "url": "https://www.torfx.com/everyday-transfers",
-      "context": "How long does an international money transfer take?"
-    },
-    {
-      "topic": "fees",
-      "text": "At TorFX, we don't charge transfer fees or commission, and opening an account is free, with no obligation to make a transfer.",
-      "url": "https://www.torfx.com/everyday-transfers",
-      "context": "What fees are associated with sending money internationally?"
-    },
-    {
-      "topic": "countries",
-      "text": "We support transfer to 120+ countries in 40+ currencies, including EUR, USD, AUD, NZD, ZAR and more.",
-      "url": "https://www.torfx.com/help",
-      "context": "What currencies can I transfer with TorFX?"
-    },
-    {
-      "topic": "safeguarding",
-      "text": "TorFX is authorised by the Financial Conduct Authority (FCA) as an Electronic Money Institution and safeguards relevant customer funds in segregated accounts, separate from our own business funds.",
-      "url": "https://www.torfx.com/help",
-      "context": "Is it safe to transfer large sums of money internationally?"
-    },
-    {
-      "topic": "speed",
-      "text": "Most international money transfers with TorFX arrive on the same working day, although some may take up to two working days or longer, depending on the destination, currency and receiving bank.",
-      "url": "https://www.torfx.com/help",
-      "context": "How long does a large international money transfer take?"
-    },
-    {
-      "topic": "identity",
-      "text": "Proof of identity: A valid passport or driving licence.",
-      "url": "https://www.torfx.com/help",
-      "context": "What documents do I need to transfer a large sum of money?"
-    },
-    {
-      "topic": "identity",
-      "text": "Proof of address: A recent utility bill or another document confirming your residential address.",
-      "url": "https://www.torfx.com/help",
-      "context": "What documents do I need to transfer a large sum of money?"
-    },
-    {
-      "topic": "countries",
-      "text": "Transfers to 120+ countries",
-      "url": "https://www.torfx.com/emigrating",
-      "context": "Emigrating? Save on currency transfers with TorFX — Why use TorFX for currency transfers when you’re emigrating? — 40+ currencies"
-    },
-    {
-      "topic": "countries",
-      "text": "Send 40+ currencies to 120+ countries",
-      "url": "https://www.torfx.com/business"
-    },
-    {
-      "topic": "safeguarding",
-      "text": "We safeguard funds in segregated client accounts*, follow strict compliance procedures, and hold the highest credit rating with Dun & Bradstreet.",
-      "url": "https://www.torfx.com/business",
-      "context": "FX & international payments for business"
-    }
-  ],
+  "fetchedAt": "2026-12-21T12:58:26.720Z",
+  "status": "error",
+  "pages": [],
+  "quotes": [],
   "attempts": [
     {
       "url": "https://www.torfx.com/faqs",
+      "status": "error",
+      "reason": "HTTP 403"
+    },
+    {
+      "url": "https://www.torfx.com/everyday-transfers",
       "status": "error",
       "reason": "HTTP 403"
     },
@@ -113,29 +21,15 @@
       "reason": "HTTP 403"
     },
     {
+      "url": "https://www.torfx.com/help",
+      "status": "error",
+      "reason": "HTTP 403"
+    },
+    {
       "url": "https://www.torfx.com/",
       "status": "error",
       "reason": "HTTP 403"
-    },
-    {
-      "url": "https://www.torfx.com/large-transfers",
-      "status": "error",
-      "reason": "HTTP 403"
-    },
-    {
-      "url": "https://www.torfx.com/repatriation-of-funds",
-      "status": "error",
-      "reason": "HTTP 403"
-    },
-    {
-      "url": "https://www.torfx.com/buy-property-abroad",
-      "status": "error",
-      "reason": "HTTP 403"
-    },
-    {
-      "url": "https://www.torfx.com/international-business-payments",
-      "status": "error",
-      "reason": "HTTP 403"
     }
-  ]
+  ],
+  "error": "HTTP 403"
 }

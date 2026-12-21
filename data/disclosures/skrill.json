@@ -1,16 +1,16 @@
 {
   "slug": "skrill",
   "url": "https://www.skrill.com/en/",
-  "fetchedAt": "2026-12-14T22:28:40.556Z",
+  "fetchedAt": "2026-12-21T12:56:18.682Z",
   "status": "found",
   "statements": [
     {
-      "text": "Copyright © 2026 Paysafe Holdings UK Limited. All rights reserved. Skrill Limited (FRN: 900001) is authorised by the Financial Conduct Authority under the Electronic Money Regulations 2011 for the issuing of electronic money and payment instruments. Skrill is a registered trademark of Skrill Limited. Paysafe Financial Services Limited (FRN: 900015) is authorised by the Financial Conduct Authority under the Electronic Money Regulations 2011 for the issuing of electronic money and payment instruments. Skrill Limited is registered with the Financial Conduct Authority as a cryptoasset firm under the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017.",
+      "text": "版权所有 © 2026 Paysafe Holdings UK Limited. 版权所有。 Skrill Limited (FRN: 900001) 由 Financial Conduct Authority 根据 2011 年发布的《电子货币条例》授权，准许发行电子货币和支付工具。 Skrill 是 Skrill Limited 的注册商标。 Paysafe Financial Services Limited(FRN编号： 900015) 由 Financial Conduct Authority(FCA) 根据《2011 年电子货币条例》的规定授权发行电子货币和支付票据。 Skrill Limited 根据 2017 年《洗钱、恐怖主义融资和资金转移（付款人信息）条例》在(Financial Conduct Authority)英国金融行为监管局注册为加密资产公司。",
       "frns": [
-        "900001",
-        "900015"
+        "900001"
       ],
-      "companyNumbers": []
+      "companyNumbers": [],
+      "url": "https://www.skrill.com/cn/support/question/59/what-is-skrill-money-transfer-and-how-do-i-use-it/"
     },
     {
       "text": "Copyright © 2026 Paysafe Holdings UK Limited. All rights reserved. Skrill Limited (FRN: 900001) is authorised by the Financial Conduct Authority under the Electronic Money Regulations 2011 for the issuing of electronic money and payment instruments. Skrill is a registered trademark of Skrill Limited. Paysafe Financial Services Limited (FRN: 900015) is authorised by the Financial Conduct Authority under the Electronic Money Regulations 2011 for the issuing of electronic money and payment instruments.",
@@ -20,6 +20,15 @@
       ],
       "companyNumbers": [],
       "url": "https://www.skrill.com/en/crypto/live-cryptocurrency-prices/"
+    },
+    {
+      "text": "Copyright © 2026 Paysafe Holdings UK Limited. All rights reserved. Skrill Limited (FRN: 900001) is authorised by the Financial Conduct Authority under the Electronic Money Regulations 2011 for the issuing of electronic money and payment instruments. Skrill is a registered trademark of Skrill Limited. Paysafe Financial Services Limited (FRN: 900015) is authorised by the Financial Conduct Authority under the Electronic Money Regulations 2011 for the issuing of electronic money and payment instruments. Skrill Limited is registered with the Financial Conduct Authority as a cryptoasset firm under the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017.",
+      "frns": [
+        "900001",
+        "900015"
+      ],
+      "companyNumbers": [],
+      "url": "https://www.skrill.com/en/footer/terms-conditions/skrillaccounttermsofuse/"
     }
   ]
 }

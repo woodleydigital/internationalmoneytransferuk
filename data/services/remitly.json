@@ -1,6 +1,6 @@
 {
   "slug": "remitly",
-  "fetchedAt": "2026-12-14T22:29:16.697Z",
+  "fetchedAt": "2026-12-21T12:57:00.360Z",
   "status": "found",
   "pages": [
     "https://www.remitly.com/gb/en/landing/send-limits",
@@ -18,14 +18,20 @@
   ],
   "quotes": [
     {
-      "topic": "fees",
-      "text": "Better rates, no hidden fees, and over 90% of funded transfers are delivered in under an hour.",
+      "topic": "speed",
+      "text": "Better rates, no hidden fees, and about 84% of transfers are delivered in under 1 minute, with most in seconds.",
       "url": "https://www.remitly.com/gb/en/money-transfer/large-amounts",
       "context": "Large amount transfers from the United Kingdom — Send large international transfers for m o r t g a g e s i n v e s t m e n t s r e t i r e m e n t t u i t i o n f a m i l y s u p p o r t a n y t h i n g e l s e"
     },
     {
       "topic": "payout",
       "text": "Bank accounts and mobile wallets served by our global network",
+      "url": "https://www.remitly.com/gb/en/money-transfer/large-amounts",
+      "context": "Large amount transfers from the United Kingdom"
+    },
+    {
+      "topic": "speed",
+      "text": "About 84% of transfers are delivered in under 1 minute, with most in seconds *",
       "url": "https://www.remitly.com/gb/en/money-transfer/large-amounts",
       "context": "Large amount transfers from the United Kingdom"
     },
@@ -88,6 +94,12 @@
       "text": "Available in 130+ countries.",
       "url": "https://www.remitly.com/gb/en",
       "context": "Send money. Make progress."
+    },
+    {
+      "topic": "fees",
+      "text": "Simply create your account on the Remitly app or at Remitly.com ⁠ (opens in new window) , enter the amount you'd like to send, and choose your recipient's preferred delivery method — whether that's a bank deposit, cash pickup, or others, depending on availability in the receiving country you’ve selected. You'll see the full cost of your transfer, including the exchange rate and any fees, before you send.",
+      "url": "https://www.remitly.com/gb/en/money-transfer",
+      "context": "Send international money transfers from the United Kingdom — Get help with sending money from the United Kingdom — How to send money internationally from the United Kingdom?"
     }
   ],
   "attempts": []

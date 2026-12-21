@@ -1,6 +1,6 @@
 {
   "slug": "paysend",
-  "fetchedAt": "2026-12-14T22:32:01.364Z",
+  "fetchedAt": "2026-12-21T12:59:37.904Z",
   "status": "found",
   "pages": [
     "https://help.paysend.com/hc/en-gb/articles/29196188595741-Understanding-Paysend-fees",
@@ -13,8 +13,8 @@
     "https://help.paysend.com/hc/en-gb/articles/20452304793629-How-to-check-if-I-can-send-money-to-a-particular-country",
     "https://help.paysend.com/hc/en-gb/sections/5989355466013-Fees-Exchange-rates",
     "https://help.paysend.com/hc/en-gb/articles/5989311261341-Understanding-Paysend-fees",
-    "https://help.paysend.com/hc/en-gb/articles/21060875270685-Cash-pickup-in-Latin-America-Mexico-Dominican-Republic-Guatemala-Honduras-El-Salvador",
-    "https://help.paysend.com/hc/en-gb/articles/31425930504221-How-can-I-cancel-a-cash-pickup-transfer"
+    "https://help.paysend.com/hc/en-gb/articles/39573095187741-My-recipient-says-the-cash-pickup-transfer-can-t-be-located",
+    "https://help.paysend.com/hc/en-gb/articles/21060875270685-Cash-pickup-in-Latin-America-Mexico-Dominican-Republic-Guatemala-Honduras-El-Salvador"
   ],
   "quotes": [
     {
@@ -34,6 +34,12 @@
     },
     {
       "topic": "payout",
+      "text": "My recipient says the cash pickup transfer can't be located",
+      "url": "https://help.paysend.com/hc/en-gb/articles/10511349392413-How-to-send-money-to-a-Paysend-account-via-mobile-number",
+      "context": "Can I increase the limit for one transfer?"
+    },
+    {
+      "topic": "payout",
       "text": "Cash pickup in Latin America: Mexico, Dominican Republic, Guatemala, Honduras, El Salvador",
       "url": "https://help.paysend.com/hc/en-gb/articles/10511349392413-How-to-send-money-to-a-Paysend-account-via-mobile-number",
       "context": "What details do I need to send a bank transfer?"
@@ -41,12 +47,6 @@
     {
       "topic": "payout",
       "text": "Cash pickup transfers: common issues and how to resolve them",
-      "url": "https://help.paysend.com/hc/en-gb/articles/10511349392413-How-to-send-money-to-a-Paysend-account-via-mobile-number",
-      "context": "How to send money to a Paysend account via mobile number?"
-    },
-    {
-      "topic": "payout",
-      "text": "Cash pickup in the Philippines",
       "url": "https://help.paysend.com/hc/en-gb/articles/10511349392413-How-to-send-money-to-a-Paysend-account-via-mobile-number",
       "context": "How to send money to a Paysend account via mobile number?"
     },

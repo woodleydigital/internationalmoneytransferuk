@@ -1,6 +1,6 @@
 {
   "slug": "taptap-send",
-  "fetchedAt": "2026-12-14T22:32:06.559Z",
+  "fetchedAt": "2026-12-21T12:59:43.385Z",
   "status": "found",
   "pages": [
     "https://support.taptapsend.com/en/sending-countries/how-do-i-send-money-from-the-uk",
@@ -9,12 +9,11 @@
     "https://support.taptapsend.com/en/fees-and-pricing/what-are-my-sending-limits-at-taptap-send",
     "https://support.taptapsend.com/en/sending-countries",
     "https://support.taptapsend.com/en",
-    "https://www.taptapsend.com/en-gb/send-money-to/bangladesh",
-    "https://www.taptapsend.com/en-gb/send-money-to/brazil",
-    "https://www.taptapsend.com/en-gb/send-money-to/colombia",
-    "https://www.taptapsend.com/en-gb/send-money-to/egypt",
-    "https://www.taptapsend.com/en-gb/send-money-to/ghana",
-    "https://www.taptapsend.com/en-gb/send-money-to/guatemala"
+    "https://support.taptapsend.com/en/fees-and-pricing",
+    "https://support.taptapsend.com/en/sending-countries/where-can-i-send-money-with-taptap-send",
+    "https://support.taptapsend.com/en/sending-countries/how-do-i-send-money-from-australia",
+    "https://support.taptapsend.com/en/sending-countries/how-do-i-send-money-from-bahrain",
+    "https://support.taptapsend.com/en/sending-countries/how-do-i-send-money-from-brazil"
   ],
   "quotes": [
     {
@@ -85,38 +84,15 @@
     },
     {
       "topic": "payout",
-      "text": "Transfer to bKash, Nagad or Rocket mobile wallets, any Bangladeshi bank, or cash pickup at BRAC Bank, Islami Bank and others.",
-      "url": "https://www.taptapsend.com/en-gb/send-money-to/bangladesh",
-      "context": "Send money to Bangladesh — transfers to BKash, Nagad, Rocket and any bank"
+      "text": "For transfers to mobile money wallets, limits are set by the receiving provider and depend on the type of wallet your recipient holds.",
+      "url": "https://support.taptapsend.com/en/sending-countries/how-do-i-send-money-from-australia",
+      "context": "How do I send money from Australia? — What are my sending limits?"
     },
     {
       "topic": "payout",
-      "text": "You can send money via Taptap Send to bank accounts at Bancolombia, Davivienda, Nu Bank, and Grupo Aval banks in Colombia.",
-      "url": "https://www.taptapsend.com/en-gb/send-money-to/colombia",
-      "context": "How can I send money to Colombia?"
-    },
-    {
-      "topic": "speed",
-      "text": "If the recipient's name is misspelled, a first or last name is missing, or the account number is incorrect, this will trigger a manual review by the bank, which may take up to 4 days. +",
-      "url": "https://www.taptapsend.com/en-gb/send-money-to/colombia",
-      "context": "Incorrect information in the recipient's details:"
-    },
-    {
-      "topic": "countries",
-      "text": "Send money to over 80 countries at a great exchange rate",
-      "url": "https://www.taptapsend.com/en-gb/send-money-to/guatemala"
-    },
-    {
-      "topic": "countries",
-      "text": "Taptap Send is a mobile app that lets you send money securely and affordably to more than 80 countries in Latin America, Africa, and Asia.",
-      "url": "https://www.taptapsend.com/en-gb/send-money-to/guatemala",
-      "context": "What is Taptap Send?"
-    },
-    {
-      "topic": "limits",
-      "text": "Transaction limit: up to $2,500 USD",
-      "url": "https://www.taptapsend.com/en-gb/send-money-to/guatemala",
-      "context": "How much money can I send to Guatemala?"
+      "text": "For transfers to mobile money wallets, limits are set by the receiving provider and depend on the type of wallet your recipient holds.",
+      "url": "https://support.taptapsend.com/en/sending-countries/how-do-i-send-money-from-bahrain",
+      "context": "How do I send money from Bahrain? — What are my sending limits?"
     }
   ],
   "attempts": []

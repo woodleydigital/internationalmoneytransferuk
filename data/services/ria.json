@@ -1,16 +1,13 @@
 {
   "slug": "ria",
-  "fetchedAt": "2026-12-14T22:30:15.034Z",
+  "fetchedAt": "2026-12-21T12:57:57.143Z",
   "status": "found",
   "pages": [
     "https://www.riamoneytransfer.com/en-gb/send-money-online/",
-    "https://www.riamoneytransfer.com/en-gb/terms/",
     "https://help.riamoneytransfer.com/hc/en-us/articles/4407752015249-How-our-fees-and-exchange-rates-work",
-    "https://www.riamoneytransfer.com/en-gb/mobile-app/",
-    "https://www.riamoneytransfer.com/en-gb/send-money-to-europe/",
-    "https://www.riamoneytransfer.com/en-gb/send-money-to-latin-america/",
+    "https://www.riamoneytransfer.com/en-gb/send-money-to-asia/",
     "https://www.riamoneytransfer.com/en-gb/send-money-to-north-america/",
-    "https://www.riamoneytransfer.com/en-gb/send-money-to-afghanistan/"
+    "https://www.riamoneytransfer.com/en-gb/send-money-to-oceania/"
   ],
   "quotes": [
     {
@@ -66,45 +63,39 @@
       "context": "What are the online money transfer limits?"
     },
     {
-      "topic": "payout",
-      "text": "9.1 Our Service provides various options by which a Payment Transaction is received, including cash at a Paying Agent, direct to a bank account or via our home delivery service, where available.",
-      "url": "https://www.riamoneytransfer.com/en-gb/terms/",
-      "context": "9. PAYMENT TRANSACTION EXECUTION"
-    },
-    {
-      "topic": "fees",
-      "text": "12.2 In accordance with the Regulations and before execution of a Payment Order, we shall provide information to you regarding the fee and any applicable exchange rates, which will be displayed in the order preview section of the Ria Money Transfer App.",
-      "url": "https://www.riamoneytransfer.com/en-gb/terms/",
-      "context": "12. FEES"
-    },
-    {
-      "topic": "safeguarding",
-      "text": "Relevant Funds will be safeguarded for as long as they are held by RIA, i.e. until funds are collected by the Beneficiary at destination or are paid out to the Recipient’s payment service provider.",
-      "url": "https://www.riamoneytransfer.com/en-gb/terms/",
-      "context": "18. SAFEGUARDING"
-    },
-    {
       "topic": "fees",
       "text": "Be aware that \"No fee\" may not mean \"no cost\" as cost may be built into the exchange rate margin",
       "url": "https://help.riamoneytransfer.com/hc/en-us/articles/4407752015249-How-our-fees-and-exchange-rates-work"
     },
     {
+      "topic": "fees",
+      "text": "In some countries, fees vary by payment method.",
+      "url": "https://help.riamoneytransfer.com/hc/en-us/articles/4407752015249-How-our-fees-and-exchange-rates-work",
+      "context": "Do payment methods have different fees?"
+    },
+    {
+      "topic": "payout",
+      "text": "Your loved one can receive fast, secure money transfers directly to their bank account.",
+      "url": "https://www.riamoneytransfer.com/en-gb/send-money-to-asia/",
+      "context": "Send money to Asia from the UK"
+    },
+    {
       "topic": "countries",
-      "text": "Send money to 190+ countries in just a few taps.",
-      "url": "https://www.riamoneytransfer.com/en-gb/mobile-app/",
-      "context": "Send money with the Ria app in the UK"
+      "text": "Send money to 200+ countries, track transfers, save recipients, find nearby locations, and more.",
+      "url": "https://www.riamoneytransfer.com/en-gb/send-money-to-asia/",
+      "context": "Send money to Asia from the UK"
     },
     {
       "topic": "speed",
-      "text": "It typically finalizes within the same day— usually within minutes —so your recipient could receive money almost immediately.",
-      "url": "https://www.riamoneytransfer.com/en-gb/send-money-to-europe/",
-      "context": "How long does it take to send money to Europe from the U.S.?"
+      "text": "I t typically finalizes within the same day—usually within minutes —so your recipient could receive money almost immediately.",
+      "url": "https://www.riamoneytransfer.com/en-gb/send-money-to-asia/",
+      "context": "How long does it take to send money to Asia?"
     },
     {
       "topic": "speed",
       "text": "This method usually takes 3-5 business days with smaller fees.",
-      "url": "https://www.riamoneytransfer.com/en-gb/send-money-to-europe/",
-      "context": "How long does it take to send money to Europe from the U.S.?"
+      "url": "https://www.riamoneytransfer.com/en-gb/send-money-to-asia/",
+      "context": "How long does it take to send money to Asia?"
     }
   ],
   "attempts": [
@@ -114,7 +105,17 @@
       "reason": "HTTP 403"
     },
     {
+      "url": "https://www.riamoneytransfer.com/en-gb/terms/",
+      "status": "error",
+      "reason": "HTTP 403"
+    },
+    {
       "url": "https://www.riamoneytransfer.com/en-gb/",
+      "status": "error",
+      "reason": "HTTP 403"
+    },
+    {
+      "url": "https://www.riamoneytransfer.com/en-gb/mobile-app/",
       "status": "error",
       "reason": "HTTP 403"
     },
@@ -129,12 +130,17 @@
       "reason": "HTTP 403"
     },
     {
-      "url": "https://www.riamoneytransfer.com/en-gb/send-money-to-asia/",
+      "url": "https://www.riamoneytransfer.com/en-gb/send-money-to-europe/",
       "status": "error",
       "reason": "HTTP 403"
     },
     {
-      "url": "https://www.riamoneytransfer.com/en-gb/send-money-to-oceania/",
+      "url": "https://www.riamoneytransfer.com/en-gb/send-money-to-latin-america/",
+      "status": "error",
+      "reason": "HTTP 403"
+    },
+    {
+      "url": "https://www.riamoneytransfer.com/en-gb/send-money-to-afghanistan/",
       "status": "error",
       "reason": "HTTP 403"
     },

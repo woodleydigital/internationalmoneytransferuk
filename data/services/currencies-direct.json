@@ -1,39 +1,40 @@
 {
   "slug": "currencies-direct",
-  "fetchedAt": "2026-12-14T22:30:53.079Z",
-  "status": "found",
-  "pages": [
-    "https://help.currenciesdirect.com/en/sending-money/do-i-pay-any-fees-for-sending-money-needs-check",
-    "https://help.currenciesdirect.com/en/sending-money/do-you-limit-how-much-i-can-send",
-    "https://help.currenciesdirect.com/en/sending-money/how-long-does-a-transfer-take",
-    "https://help.currenciesdirect.com/en/money-in-your-account/what-currencies-can-i-add-keep-or-receive-in-my-currencies-direct-wallets",
-    "https://www.currenciesdirect.com/en-us",
-    "https://help.currenciesdirect.com/pt/enviando-dinheiro/voce-limita-quanto-eu-posso-enviar"
-  ],
-  "quotes": [
+  "fetchedAt": "2026-12-21T12:58:28.145Z",
+  "status": "error",
+  "pages": [],
+  "quotes": [],
+  "attempts": [
     {
-      "topic": "fees",
-      "text": "We don’t charge transfer fees at Currencies Direct.",
       "url": "https://help.currenciesdirect.com/en/sending-money/do-i-pay-any-fees-for-sending-money-needs-check",
-      "context": "Do I pay any fees for sending money?"
+      "status": "error",
+      "reason": "HTTP 403"
     },
     {
-      "topic": "countries",
-      "text": "You can send and receive 49 currencies with Currencies Direct.",
-      "url": "https://help.currenciesdirect.com/en/money-in-your-account/what-currencies-can-i-add-keep-or-receive-in-my-currencies-direct-wallets",
-      "context": "Which currencies can I add, keep or receive in my Currencies Direct wallets?"
-    }
-  ],
-  "attempts": [
+      "url": "https://help.currenciesdirect.com/en/sending-money/do-you-limit-how-much-i-can-send",
+      "status": "error",
+      "reason": "HTTP 403"
+    },
+    {
+      "url": "https://help.currenciesdirect.com/en/sending-money/how-long-does-a-transfer-take",
+      "status": "error",
+      "reason": "HTTP 403"
+    },
     {
       "url": "https://help.currenciesdirect.com/en/privacy-and-security/how-is-my-money-protected",
       "status": "error",
       "reason": "HTTP 403"
     },
     {
-      "url": "https://help.currenciesdirect.com/en",
+      "url": "https://help.currenciesdirect.com/en/money-in-your-account/what-currencies-can-i-add-keep-or-receive-in-my-currencies-direct-wallets",
+      "status": "error",
+      "reason": "HTTP 403"
+    },
+    {
+      "url": "https://www.currenciesdirect.com/",
       "status": "error",
       "reason": "HTTP 403"
     }
-  ]
+  ],
+  "error": "HTTP 403"
 }
